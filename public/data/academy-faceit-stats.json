@@ -42,10 +42,10 @@
       "country": "ua",
       "avatar": "https://distribution.faceit-cdn.net/images/951bc299-9b42-40c6-9570-9a34812e4d53.jpg",
       "level": 9,
-      "elo": 1807,
+      "elo": 1780,
       "kd": 1.06,
       "winRate": 53,
-      "matches": 807,
+      "matches": 808,
       "faceitUrl": "https://www.faceit.com/ru/players/AGREGAT"
     },
     {
@@ -54,10 +54,10 @@
       "country": "ua",
       "avatar": "https://distribution.faceit-cdn.net/images/2138965a-96b6-4af9-a5f4-16ba0b8aed6b.jpg",
       "level": 7,
-      "elo": 1470,
+      "elo": 1455,
       "kd": 0.96,
-      "winRate": 53,
-      "matches": 455,
+      "winRate": 52,
+      "matches": 458,
       "faceitUrl": "https://www.faceit.com/ru/players/syro_S"
     }
   ]
