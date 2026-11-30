@@ -114,8 +114,8 @@
       "country": "ua",
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/Manocivnyk",
-      "level": 10,
-      "elo": 2677,
+      "level": null,
+      "elo": null,
       "role": "SUPPORT",
       "reason": "Лучший вклад гранатами и ассистами",
       "confidence": 78,
@@ -3885,5 +3885,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-11-30T02:50:34.212Z"
+  "updatedAt": "2026-11-30T12:25:32.852Z"
 }
