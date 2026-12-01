@@ -6,8 +6,8 @@
   "teamAvatar": "https://distribution.faceit-cdn.net/images/64381166-2ad6-40ea-960d-552b20a65948.jpg",
   "gameId": "cs2",
   "tournaments": 45,
-  "matches": 104,
-  "wins": 84,
+  "matches": 106,
+  "wins": 86,
   "winRate": 81,
   "players": 7,
   "roster": [
@@ -35,13 +35,13 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/VaLaF",
       "level": 10,
-      "elo": 2615,
+      "elo": 2645,
       "role": "AWP",
       "reason": "Закреплённая роль основного состава ISTe",
       "confidence": 100,
       "roleSource": "ISTe manual roster override",
       "winRate": 51,
-      "kd": 1.37
+      "kd": 1.42
     },
     {
       "playerId": "4d0fc965-7c1e-4f7b-82c3-db5181680c61",
@@ -51,13 +51,13 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/vladikavkaz0",
       "level": 10,
-      "elo": 2246,
+      "elo": 2223,
       "role": "ENTRY",
       "reason": "Сильнейшие показатели первых контактов",
       "confidence": 80,
       "roleSource": "FACEIT statistical inference",
       "winRate": 51,
-      "kd": 1.25
+      "kd": 1.26
     },
     {
       "playerId": "e3a6472a-262c-4476-b17f-3901210a2c86",
@@ -73,7 +73,7 @@
       "confidence": 100,
       "roleSource": "ISTe manual roster override",
       "winRate": 51,
-      "kd": 1.1
+      "kd": 1.11
     },
     {
       "playerId": "2f447791-fb9c-43eb-b191-a04b51a17b1d",
@@ -89,7 +89,7 @@
       "confidence": 100,
       "roleSource": "ISTe manual roster override",
       "winRate": 51,
-      "kd": 1.06
+      "kd": 1.07
     },
     {
       "playerId": "a9e3d469-bb70-4ae5-8cf3-dee726c8a82d",
@@ -105,7 +105,7 @@
       "confidence": 62,
       "roleSource": "FACEIT statistical inference",
       "winRate": 50,
-      "kd": 1.01
+      "kd": 1.03
     },
     {
       "playerId": "9eca438a-e63a-416b-8e4b-42daf6491da8",
@@ -114,8 +114,8 @@
       "country": "ua",
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/Manocivnyk",
-      "level": null,
-      "elo": null,
+      "level": 10,
+      "elo": 2707,
       "role": "SUPPORT",
       "reason": "Лучший вклад гранатами и ассистами",
       "confidence": 78,
@@ -125,6 +125,30 @@
     }
   ],
   "teamMatches": [
+    {
+      "matchId": "1-dac3964d-3fe9-425c-aed1-40da06d99732",
+      "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-dac3964d-3fe9-425c-aed1-40da06d99732",
+      "tournamentId": "ef507b5e-9286-42cd-8e4d-cf9b4b25d58c",
+      "competitionName": "S59 EU Open10 B - Playoffs",
+      "competitionType": "championship",
+      "bestOf": null,
+      "round": null,
+      "status": "finished",
+      "result": "win",
+      "scheduledAt": "2026-11-30T18:59:54.000Z",
+      "startedAt": "2026-11-30T18:59:54.000Z",
+      "finishedAt": "2026-11-30T19:29:38.000Z",
+      "ownTeam": {
+        "name": "ISTe",
+        "avatar": "https://distribution.faceit-cdn.net/images/64381166-2ad6-40ea-960d-552b20a65948.jpg",
+        "score": 13
+      },
+      "opponent": {
+        "name": "Ygro pyr",
+        "avatar": "https://distribution.faceit-cdn.net/images/ed9ef3cc-ecc3-4bf4-be30-e054662e3246.jpg",
+        "score": 5
+      }
+    },
     {
       "matchId": "1-785bd947-6b33-4e5a-9a8a-0c59b919114e",
       "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-785bd947-6b33-4e5a-9a8a-0c59b919114e",
@@ -3870,14 +3894,14 @@
       }
     }
   ],
-  "teamMatchCount": 156,
+  "teamMatchCount": 157,
   "matchSync": {
     "source": "FACEIT tournaments and verified team roster history",
     "fullSync": false,
     "tournamentsScanned": 0,
     "failedTournaments": 0,
     "historyPlayersScanned": 8,
-    "historyMatchesFound": 23,
+    "historyMatchesFound": 24,
     "lastFullSyncAt": "2026-08-05T10:03:26.143Z"
   },
   "roleModel": {
@@ -3885,5 +3909,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-11-30T12:25:32.852Z"
+  "updatedAt": "2026-12-01T02:48:36.428Z"
 }
