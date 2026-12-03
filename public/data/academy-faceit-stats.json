@@ -30,10 +30,10 @@
       "country": "ua",
       "avatar": "https://distribution.faceit-cdn.net/images/b1cdce43-4629-4739-af8f-1e4dbfb2107b.jpg",
       "level": 8,
-      "elo": 1604,
+      "elo": 1541,
       "kd": 0.97,
       "winRate": 49,
-      "matches": 757,
+      "matches": 763,
       "faceitUrl": "https://www.faceit.com/ru/players/DETT3N"
     },
     {
@@ -41,11 +41,11 @@
       "playerId": "c747ef01-b809-4d13-bf32-9752dc590d48",
       "country": "ua",
       "avatar": "https://distribution.faceit-cdn.net/images/951bc299-9b42-40c6-9570-9a34812e4d53.jpg",
-      "level": 8,
-      "elo": 1724,
-      "kd": 1.06,
+      "level": 9,
+      "elo": 1798,
+      "kd": 1.07,
       "winRate": 53,
-      "matches": 815,
+      "matches": 821,
       "faceitUrl": "https://www.faceit.com/ru/players/AGREGAT"
     },
     {
@@ -54,10 +54,10 @@
       "country": "ua",
       "avatar": "https://distribution.faceit-cdn.net/images/2138965a-96b6-4af9-a5f4-16ba0b8aed6b.jpg",
       "level": 7,
-      "elo": 1493,
+      "elo": 1442,
       "kd": 0.96,
       "winRate": 52,
-      "matches": 468,
+      "matches": 470,
       "faceitUrl": "https://www.faceit.com/ru/players/syro_S"
     }
   ]

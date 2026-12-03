@@ -6,8 +6,8 @@
   "teamAvatar": "https://distribution.faceit-cdn.net/images/64381166-2ad6-40ea-960d-552b20a65948.jpg",
   "gameId": "cs2",
   "tournaments": 45,
-  "matches": 106,
-  "wins": 86,
+  "matches": 108,
+  "wins": 88,
   "winRate": 81,
   "players": 7,
   "roster": [
@@ -41,7 +41,7 @@
       "confidence": 100,
       "roleSource": "ISTe manual roster override",
       "winRate": 51,
-      "kd": 1.42
+      "kd": 1.41
     },
     {
       "playerId": "4d0fc965-7c1e-4f7b-82c3-db5181680c61",
@@ -51,13 +51,13 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/vladikavkaz0",
       "level": 10,
-      "elo": 2318,
+      "elo": 2316,
       "role": "ENTRY",
       "reason": "Сильнейшие показатели первых контактов",
       "confidence": 80,
       "roleSource": "FACEIT statistical inference",
       "winRate": 51,
-      "kd": 1.25
+      "kd": 1.24
     },
     {
       "playerId": "e3a6472a-262c-4476-b17f-3901210a2c86",
@@ -105,7 +105,7 @@
       "confidence": 100,
       "roleSource": "ISTe manual roster override",
       "winRate": 51,
-      "kd": 1.05
+      "kd": 1.07
     },
     {
       "playerId": "9eca438a-e63a-416b-8e4b-42daf6491da8",
@@ -115,16 +115,40 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/Manocivnyk",
       "level": 10,
-      "elo": 2647,
+      "elo": 2677,
       "role": "SUPPORT",
       "reason": "Лучший вклад гранатами и ассистами",
       "confidence": 78,
       "roleSource": "FACEIT statistical inference",
       "winRate": 51,
-      "kd": 1.12
+      "kd": 1.13
     }
   ],
   "teamMatches": [
+    {
+      "matchId": "1-6d534fd5-0057-47ed-969a-59c3bd7e70fb",
+      "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-6d534fd5-0057-47ed-969a-59c3bd7e70fb",
+      "tournamentId": "ef507b5e-9286-42cd-8e4d-cf9b4b25d58c",
+      "competitionName": "S59 EU Open10 B - Playoffs",
+      "competitionType": "championship",
+      "bestOf": null,
+      "round": null,
+      "status": "finished",
+      "result": "win",
+      "scheduledAt": "2026-12-02T18:53:15.000Z",
+      "startedAt": "2026-12-02T18:53:15.000Z",
+      "finishedAt": "2026-12-02T19:43:33.000Z",
+      "ownTeam": {
+        "name": "ISTe",
+        "avatar": "https://distribution.faceit-cdn.net/images/64381166-2ad6-40ea-960d-552b20a65948.jpg",
+        "score": 13
+      },
+      "opponent": {
+        "name": "Apostle x Curiosity",
+        "avatar": "https://distribution.faceit-cdn.net/images/888718b0-8a18-4521-a1a2-b9ff7d29ed88.jpg",
+        "score": 6
+      }
+    },
     {
       "matchId": "1-dac3964d-3fe9-425c-aed1-40da06d99732",
       "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-dac3964d-3fe9-425c-aed1-40da06d99732",
@@ -3894,14 +3918,14 @@
       }
     }
   ],
-  "teamMatchCount": 157,
+  "teamMatchCount": 158,
   "matchSync": {
     "source": "FACEIT tournaments and verified team roster history",
     "fullSync": false,
     "tournamentsScanned": 0,
     "failedTournaments": 0,
     "historyPlayersScanned": 8,
-    "historyMatchesFound": 24,
+    "historyMatchesFound": 25,
     "lastFullSyncAt": "2026-08-05T10:03:26.143Z"
   },
   "roleModel": {
@@ -3909,5 +3933,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-12-02T15:55:44.073Z"
+  "updatedAt": "2026-12-03T17:41:35.449Z"
 }
