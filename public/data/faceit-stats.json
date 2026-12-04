@@ -35,7 +35,7 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/VaLaF",
       "level": 10,
-      "elo": 2645,
+      "elo": 2615,
       "role": "AWP",
       "reason": "Закреплённая роль основного состава ISTe",
       "confidence": 100,
@@ -51,13 +51,13 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/vladikavkaz0",
       "level": 10,
-      "elo": 2316,
+      "elo": 2223,
       "role": "ENTRY",
       "reason": "Сильнейшие показатели первых контактов",
       "confidence": 80,
       "roleSource": "FACEIT statistical inference",
       "winRate": 51,
-      "kd": 1.24
+      "kd": 1.25
     },
     {
       "playerId": "e3a6472a-262c-4476-b17f-3901210a2c86",
@@ -3933,5 +3933,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-12-03T17:41:35.449Z"
+  "updatedAt": "2026-12-04T09:17:35.916Z"
 }
