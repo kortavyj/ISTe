@@ -6,10 +6,10 @@
       "country": "ua",
       "avatar": "https://distribution.faceit-cdn.net/images/65d56713-c293-430e-9f59-2e4c6e9baf81.jpg",
       "level": 9,
-      "elo": 1871,
-      "kd": 1.23,
+      "elo": 1898,
+      "kd": 1.24,
       "winRate": 53,
-      "matches": 321,
+      "matches": 324,
       "faceitUrl": "https://www.faceit.com/ru/players/ivan1love"
     },
     {
@@ -21,7 +21,7 @@
       "elo": 2064,
       "kd": 1.32,
       "winRate": 53,
-      "matches": 906,
+      "matches": 910,
       "faceitUrl": "https://www.faceit.com/ru/players/S1Zapooo"
     },
     {
@@ -42,10 +42,10 @@
       "country": "ua",
       "avatar": "https://distribution.faceit-cdn.net/images/951bc299-9b42-40c6-9570-9a34812e4d53.jpg",
       "level": 9,
-      "elo": 1833,
+      "elo": 1834,
       "kd": 1.07,
       "winRate": 53,
-      "matches": 824,
+      "matches": 826,
       "faceitUrl": "https://www.faceit.com/ru/players/AGREGAT"
     },
     {
@@ -54,10 +54,10 @@
       "country": "ua",
       "avatar": "https://distribution.faceit-cdn.net/images/2138965a-96b6-4af9-a5f4-16ba0b8aed6b.jpg",
       "level": 7,
-      "elo": 1423,
+      "elo": 1407,
       "kd": 0.96,
       "winRate": 52,
-      "matches": 473,
+      "matches": 478,
       "faceitUrl": "https://www.faceit.com/ru/players/syro_S"
     }
   ]
