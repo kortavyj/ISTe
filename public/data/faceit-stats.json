@@ -41,7 +41,7 @@
       "confidence": 100,
       "roleSource": "ISTe manual roster override",
       "winRate": 51,
-      "kd": 1.25
+      "kd": 1.38
     },
     {
       "playerId": "4d0fc965-7c1e-4f7b-82c3-db5181680c61",
@@ -120,7 +120,7 @@
       "reason": "Лучший вклад гранатами и ассистами",
       "confidence": 78,
       "roleSource": "FACEIT statistical inference",
-      "winRate": null,
+      "winRate": 51,
       "kd": 1.13
     }
   ],
@@ -3981,5 +3981,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-12-05T23:22:38.078Z"
+  "updatedAt": "2026-12-06T04:03:25.375Z"
 }
