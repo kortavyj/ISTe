@@ -35,45 +35,13 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/VaLaF",
       "level": 10,
-      "elo": 2643,
+      "elo": 2665,
       "role": "AWP",
       "reason": "Закреплённая роль основного состава ISTe",
       "confidence": 100,
       "roleSource": "ISTe manual roster override",
       "winRate": 51,
-      "kd": 1.38
-    },
-    {
-      "playerId": "a9e3d469-bb70-4ae5-8cf3-dee726c8a82d",
-      "nickname": "Droni452",
-      "avatar": "https://distribution.faceit-cdn.net/images/7e1a445c-b864-4b05-a7e2-8fb434c5fba4.jpg",
-      "country": "ua",
-      "captain": false,
-      "faceitUrl": "https://www.faceit.com/ru/players/Droni452",
-      "level": 10,
-      "elo": 2324,
-      "role": "ENTRY",
-      "reason": "Сильнейшие показатели первых контактов",
-      "confidence": 80,
-      "roleSource": "FACEIT statistical inference",
-      "winRate": 50,
-      "kd": 1.02
-    },
-    {
-      "playerId": "9eca438a-e63a-416b-8e4b-42daf6491da8",
-      "nickname": "Manocivnyk",
-      "avatar": null,
-      "country": "ua",
-      "captain": false,
-      "faceitUrl": "https://www.faceit.com/ru/players/Manocivnyk",
-      "level": 10,
-      "elo": 2652,
-      "role": "RIFLER",
-      "reason": "Универсальная стрелковая роль по сбалансированной статистике",
-      "confidence": 62,
-      "roleSource": "FACEIT statistical inference",
-      "winRate": 51,
-      "kd": 1.13
+      "kd": 1.37
     },
     {
       "playerId": "e3a6472a-262c-4476-b17f-3901210a2c86",
@@ -83,29 +51,13 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/tw3ntyq",
       "level": 10,
-      "elo": 2322,
+      "elo": 2344,
       "role": "RIFLER",
       "reason": "Закреплённая роль основного состава ISTe",
       "confidence": 100,
       "roleSource": "ISTe manual roster override",
       "winRate": 51,
       "kd": 1.13
-    },
-    {
-      "playerId": "2f447791-fb9c-43eb-b191-a04b51a17b1d",
-      "nickname": "1sagi",
-      "avatar": "https://distribution.faceit-cdn.net/images/5a978f90-6757-4e26-b1ce-fb267a90f8d4.jpg",
-      "country": "ua",
-      "captain": false,
-      "faceitUrl": "https://www.faceit.com/ru/players/1sagi",
-      "level": 10,
-      "elo": 2230,
-      "role": "RIFLER",
-      "reason": "Закреплённая роль основного состава ISTe",
-      "confidence": 100,
-      "roleSource": "ISTe manual roster override",
-      "winRate": 51,
-      "kd": 1.05
     },
     {
       "playerId": "4d0fc965-7c1e-4f7b-82c3-db5181680c61",
@@ -116,15 +68,159 @@
       "faceitUrl": "https://www.faceit.com/ru/players/vladikavkaz0",
       "level": 10,
       "elo": 2338,
+      "role": "RIFLER",
+      "reason": "Универсальная стрелковая роль по сбалансированной статистике",
+      "confidence": 62,
+      "roleSource": "FACEIT statistical inference",
+      "winRate": 51,
+      "kd": 1.27
+    },
+    {
+      "playerId": "a9e3d469-bb70-4ae5-8cf3-dee726c8a82d",
+      "nickname": "Droni452",
+      "avatar": "https://distribution.faceit-cdn.net/images/7e1a445c-b864-4b05-a7e2-8fb434c5fba4.jpg",
+      "country": "ua",
+      "captain": false,
+      "faceitUrl": "https://www.faceit.com/ru/players/Droni452",
+      "level": 10,
+      "elo": 2323,
+      "role": "RIFLER",
+      "reason": "Универсальная стрелковая роль по сбалансированной статистике",
+      "confidence": 62,
+      "roleSource": "FACEIT statistical inference",
+      "winRate": 50,
+      "kd": 1.02
+    },
+    {
+      "playerId": "2f447791-fb9c-43eb-b191-a04b51a17b1d",
+      "nickname": "1sagi",
+      "avatar": "https://distribution.faceit-cdn.net/images/5a978f90-6757-4e26-b1ce-fb267a90f8d4.jpg",
+      "country": "ua",
+      "captain": false,
+      "faceitUrl": "https://www.faceit.com/ru/players/1sagi",
+      "level": 10,
+      "elo": 2252,
+      "role": "RIFLER",
+      "reason": "Закреплённая роль основного состава ISTe",
+      "confidence": 100,
+      "roleSource": "ISTe manual roster override",
+      "winRate": 51,
+      "kd": 1.08
+    },
+    {
+      "playerId": "9eca438a-e63a-416b-8e4b-42daf6491da8",
+      "nickname": "Manocivnyk",
+      "avatar": null,
+      "country": "ua",
+      "captain": false,
+      "faceitUrl": "https://www.faceit.com/ru/players/Manocivnyk",
+      "level": 10,
+      "elo": 2674,
       "role": "SUPPORT",
       "reason": "Лучший вклад гранатами и ассистами",
       "confidence": 78,
       "roleSource": "FACEIT statistical inference",
       "winRate": 51,
-      "kd": 1.27
+      "kd": 1.12
     }
   ],
   "teamMatches": [
+    {
+      "matchId": "1-1979f2f9-a066-4358-bf29-4f9328f8c48a",
+      "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-1979f2f9-a066-4358-bf29-4f9328f8c48a",
+      "tournamentId": "f4148ddd-bce8-41b8-9131-ee83afcdd6dd",
+      "competitionName": "Europe 5v5 Queue",
+      "competitionType": "matchmaking",
+      "bestOf": null,
+      "round": null,
+      "status": "finished",
+      "result": "loss",
+      "scheduledAt": "2026-12-06T19:57:26.000Z",
+      "startedAt": "2026-12-06T19:57:26.000Z",
+      "finishedAt": "2026-12-06T21:02:26.000Z",
+      "ownTeam": {
+        "name": "team_1sagi",
+        "avatar": "https://distribution.faceit-cdn.net/images/5a978f90-6757-4e26-b1ce-fb267a90f8d4.jpg",
+        "score": 16
+      },
+      "opponent": {
+        "name": "team_KapY-_",
+        "avatar": "https://distribution.faceit-cdn.net/images/dec959dd-af60-4c4e-b6d9-2baeb5b62a6a.jpeg",
+        "score": 19
+      }
+    },
+    {
+      "matchId": "1-e0717c1a-626c-4f9b-bef9-d765e312c49c",
+      "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-e0717c1a-626c-4f9b-bef9-d765e312c49c",
+      "tournamentId": "f4148ddd-bce8-41b8-9131-ee83afcdd6dd",
+      "competitionName": "Europe 5v5 Queue",
+      "competitionType": "matchmaking",
+      "bestOf": null,
+      "round": null,
+      "status": "finished",
+      "result": "loss",
+      "scheduledAt": "2026-12-06T19:11:49.000Z",
+      "startedAt": "2026-12-06T19:11:49.000Z",
+      "finishedAt": "2026-12-06T19:54:59.000Z",
+      "ownTeam": {
+        "name": "team_1sagi",
+        "avatar": "https://distribution.faceit-cdn.net/images/5a978f90-6757-4e26-b1ce-fb267a90f8d4.jpg",
+        "score": 11
+      },
+      "opponent": {
+        "name": "team_KapY-_",
+        "avatar": "https://distribution.faceit-cdn.net/images/dec959dd-af60-4c4e-b6d9-2baeb5b62a6a.jpeg",
+        "score": 13
+      }
+    },
+    {
+      "matchId": "1-731efdb9-e8cf-4670-b9ee-eabcf7b68452",
+      "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-731efdb9-e8cf-4670-b9ee-eabcf7b68452",
+      "tournamentId": "f4148ddd-bce8-41b8-9131-ee83afcdd6dd",
+      "competitionName": "Europe 5v5 Queue",
+      "competitionType": "matchmaking",
+      "bestOf": null,
+      "round": null,
+      "status": "finished",
+      "result": "win",
+      "scheduledAt": "2026-12-06T18:29:31.000Z",
+      "startedAt": "2026-12-06T18:29:31.000Z",
+      "finishedAt": "2026-12-06T19:01:32.000Z",
+      "ownTeam": {
+        "name": "team_1sagi",
+        "avatar": "https://distribution.faceit-cdn.net/images/5a978f90-6757-4e26-b1ce-fb267a90f8d4.jpg",
+        "score": 13
+      },
+      "opponent": {
+        "name": "team_kinzA_",
+        "avatar": "https://assets.faceit-cdn.net/avatars/2e7e98c4-4171-4972-bb3e-33b3b8c07e2f_1550507623107.png",
+        "score": 2
+      }
+    },
+    {
+      "matchId": "1-1a2d2e97-3697-43b3-8af7-8c4fe73b808c",
+      "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-1a2d2e97-3697-43b3-8af7-8c4fe73b808c",
+      "tournamentId": "f4148ddd-bce8-41b8-9131-ee83afcdd6dd",
+      "competitionName": "Europe 5v5 Queue",
+      "competitionType": "matchmaking",
+      "bestOf": null,
+      "round": null,
+      "status": "finished",
+      "result": "win",
+      "scheduledAt": "2026-12-06T17:41:56.000Z",
+      "startedAt": "2026-12-06T17:41:56.000Z",
+      "finishedAt": "2026-12-06T18:24:08.000Z",
+      "ownTeam": {
+        "name": "team_1sagi",
+        "avatar": "https://distribution.faceit-cdn.net/images/5a978f90-6757-4e26-b1ce-fb267a90f8d4.jpg",
+        "score": 13
+      },
+      "opponent": {
+        "name": "team_F00S_-l",
+        "avatar": "https://assets.faceit-cdn.net/avatars/a16613c4-e3fc-4c70-8bff-4d4f9d4fd80c_1599608893172.jpg",
+        "score": 11
+      }
+    },
     {
       "matchId": "1-536b08ce-7a09-4c4d-a9c9-e428ddb79ada",
       "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-536b08ce-7a09-4c4d-a9c9-e428ddb79ada",
@@ -3966,14 +4062,14 @@
       }
     }
   ],
-  "teamMatchCount": 160,
+  "teamMatchCount": 164,
   "matchSync": {
     "source": "FACEIT tournaments and verified team roster history",
     "fullSync": false,
     "tournamentsScanned": 0,
     "failedTournaments": 0,
     "historyPlayersScanned": 8,
-    "historyMatchesFound": 27,
+    "historyMatchesFound": 31,
     "lastFullSyncAt": "2026-08-05T10:03:26.143Z"
   },
   "roleModel": {
@@ -3981,5 +4077,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-12-06T13:14:05.031Z"
+  "updatedAt": "2026-12-06T21:17:10.329Z"
 }
