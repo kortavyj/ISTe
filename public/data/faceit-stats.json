@@ -35,7 +35,7 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/VaLaF",
       "level": 10,
-      "elo": 2732,
+      "elo": 2775,
       "role": "AWP",
       "reason": "Закреплённая роль основного состава ISTe",
       "confidence": 100,
@@ -51,7 +51,7 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/vladikavkaz0",
       "level": 10,
-      "elo": 2386,
+      "elo": 2391,
       "role": "ENTRY",
       "reason": "Сильнейшие показатели первых контактов",
       "confidence": 80,
@@ -105,7 +105,7 @@
       "confidence": 62,
       "roleSource": "FACEIT statistical inference",
       "winRate": 50,
-      "kd": 1.02
+      "kd": 1.04
     },
     {
       "playerId": "9eca438a-e63a-416b-8e4b-42daf6491da8",
@@ -115,16 +115,112 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/Manocivnyk",
       "level": 10,
-      "elo": 2752,
+      "elo": 2828,
       "role": "SUPPORT",
       "reason": "Лучший вклад гранатами и ассистами",
       "confidence": 78,
       "roleSource": "FACEIT statistical inference",
-      "winRate": 51,
-      "kd": 1.15
+      "winRate": 52,
+      "kd": 1.14
     }
   ],
   "teamMatches": [
+    {
+      "matchId": "1-eba4d8b1-02a8-4f12-9a38-29a9b1a18e39",
+      "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-eba4d8b1-02a8-4f12-9a38-29a9b1a18e39",
+      "tournamentId": "f4148ddd-bce8-41b8-9131-ee83afcdd6dd",
+      "competitionName": "Europe 5v5 Queue",
+      "competitionType": "matchmaking",
+      "bestOf": null,
+      "round": null,
+      "status": "finished",
+      "result": "loss",
+      "scheduledAt": "2026-12-10T19:42:29.000Z",
+      "startedAt": "2026-12-10T19:42:29.000Z",
+      "finishedAt": "2026-12-10T20:38:11.000Z",
+      "ownTeam": {
+        "name": "team_VaLaF",
+        "avatar": "https://distribution.faceit-cdn.net/images/64381166-2ad6-40ea-960d-552b20a65948.jpg",
+        "score": 12
+      },
+      "opponent": {
+        "name": "team_edii666",
+        "avatar": "https://distribution.faceit-cdn.net/images/a2742a99-a139-4ee3-a0e6-f07b8d2802dd.jpg",
+        "score": 16
+      }
+    },
+    {
+      "matchId": "1-1a5edfe4-c953-41c7-b100-a64e0790a064",
+      "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-1a5edfe4-c953-41c7-b100-a64e0790a064",
+      "tournamentId": "f4148ddd-bce8-41b8-9131-ee83afcdd6dd",
+      "competitionName": "Europe 5v5 Queue",
+      "competitionType": "matchmaking",
+      "bestOf": null,
+      "round": null,
+      "status": "finished",
+      "result": "win",
+      "scheduledAt": "2026-12-10T18:20:36.000Z",
+      "startedAt": "2026-12-10T18:20:36.000Z",
+      "finishedAt": "2026-12-10T19:29:42.000Z",
+      "ownTeam": {
+        "name": "team_VaLaF",
+        "avatar": "https://distribution.faceit-cdn.net/images/64381166-2ad6-40ea-960d-552b20a65948.jpg",
+        "score": 19
+      },
+      "opponent": {
+        "name": "team_ziuQer",
+        "avatar": "https://distribution.faceit-cdn.net/images/5a093a2a-e430-479a-aede-d2a6fc9458fc.jpg",
+        "score": 17
+      }
+    },
+    {
+      "matchId": "1-22e62fe1-d06d-4ad6-9165-c754fbdf369b",
+      "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-22e62fe1-d06d-4ad6-9165-c754fbdf369b",
+      "tournamentId": "f4148ddd-bce8-41b8-9131-ee83afcdd6dd",
+      "competitionName": "Europe 5v5 Queue",
+      "competitionType": "matchmaking",
+      "bestOf": null,
+      "round": null,
+      "status": "finished",
+      "result": "win",
+      "scheduledAt": "2026-12-10T17:35:15.000Z",
+      "startedAt": "2026-12-10T17:35:15.000Z",
+      "finishedAt": "2026-12-10T18:15:13.000Z",
+      "ownTeam": {
+        "name": "team_VaLaF",
+        "avatar": "https://distribution.faceit-cdn.net/images/64381166-2ad6-40ea-960d-552b20a65948.jpg",
+        "score": 13
+      },
+      "opponent": {
+        "name": "team_Ni3bi3sKii",
+        "avatar": "https://distribution.faceit-cdn.net/images/3bd88fbd-eb98-4a71-9ce7-59c3e3977fbd.jpg",
+        "score": 9
+      }
+    },
+    {
+      "matchId": "1-76658296-39a7-4517-bd6c-dd64b7a34f30",
+      "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-76658296-39a7-4517-bd6c-dd64b7a34f30",
+      "tournamentId": "f4148ddd-bce8-41b8-9131-ee83afcdd6dd",
+      "competitionName": "Europe 5v5 Queue",
+      "competitionType": "matchmaking",
+      "bestOf": null,
+      "round": null,
+      "status": "finished",
+      "result": "win",
+      "scheduledAt": "2026-12-10T16:24:25.000Z",
+      "startedAt": "2026-12-10T16:24:25.000Z",
+      "finishedAt": "2026-12-10T17:20:36.000Z",
+      "ownTeam": {
+        "name": "team_VaLaF",
+        "avatar": "https://distribution.faceit-cdn.net/images/64381166-2ad6-40ea-960d-552b20a65948.jpg",
+        "score": 16
+      },
+      "opponent": {
+        "name": "team_HeartofHope_",
+        "avatar": "https://distribution.faceit-cdn.net/images/b796aee5-6ab3-49d5-a407-270cc19fb885.jpg",
+        "score": 12
+      }
+    },
     {
       "matchId": "1-e9067f38-4f6d-4f14-b6fa-42ef16828093",
       "faceitUrl": "https://www.faceit.com/ru/cs2/room/1-e9067f38-4f6d-4f14-b6fa-42ef16828093",
@@ -4278,14 +4374,14 @@
       }
     }
   ],
-  "teamMatchCount": 173,
+  "teamMatchCount": 177,
   "matchSync": {
     "source": "FACEIT tournaments and verified team roster history",
     "fullSync": false,
     "tournamentsScanned": 0,
     "failedTournaments": 0,
     "historyPlayersScanned": 8,
-    "historyMatchesFound": 39,
+    "historyMatchesFound": 42,
     "lastFullSyncAt": "2026-08-05T10:03:26.143Z"
   },
   "roleModel": {
@@ -4293,5 +4389,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-12-10T11:06:14.158Z"
+  "updatedAt": "2026-12-11T04:19:11.722Z"
 }
