@@ -18,10 +18,10 @@
       "country": "ua",
       "avatar": "https://distribution.faceit-cdn.net/images/0f89f47c-c2b3-43b2-8b64-e4363411db9e.jpg",
       "level": 10,
-      "elo": 2042,
+      "elo": 2102,
       "kd": 1.31,
       "winRate": 53,
-      "matches": 926,
+      "matches": 929,
       "faceitUrl": "https://www.faceit.com/ru/players/S1Zapooo"
     },
     {
@@ -56,8 +56,8 @@
       "level": 6,
       "elo": 1298,
       "kd": 0.96,
-      "winRate": 51,
-      "matches": 490,
+      "winRate": 52,
+      "matches": 495,
       "faceitUrl": "https://www.faceit.com/ru/players/syro_S"
     }
   ]
