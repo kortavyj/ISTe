@@ -987,7 +987,7 @@ export default function Team({ initialRoster = "main" }) {
         </div>
       </header>
 
-      <nav className="iste-roster-tabs" aria-label="ISTe rosters"><button type="button" aria-pressed={activeRoster==="main"} onClick={()=>setActiveRoster("main")}>ISTesport MAIN</button><button type="button" aria-pressed={activeRoster==="academy"} onClick={()=>setActiveRoster("academy")}>ISTe ACADEMY</button></nav>
+      <nav className="iste-roster-tabs" aria-label="ISTe rosters"><button type="button" aria-pressed={activeRoster==="main"} onClick={()=>setActiveRoster("main")}>ISTe MAIN</button><button type="button" aria-pressed={activeRoster==="academy"} onClick={()=>setActiveRoster("academy")}>ISTe ACADEMY</button></nav>
       {activeRoster === "academy" ? <>
         {academyStatsError ? <p role="status" className="team-page__empty">{language === "en" ? "FACEIT statistics are temporarily unavailable. Player profiles remain accessible." : "Статистика FACEIT тимчасово недоступна. Профілі гравців залишаються доступними."}</p> : null}
         {academyFeatured ? <div className="team-roster-showcase">
