@@ -1319,3 +1319,405 @@
   }
   .steam-achievements__dialog-result { text-align: left; }
 }
+
+
+/* Minimalist profile achievements redesign | 2026-12-16 */
+.iste-awards.steam-achievements {
+  --steam-surface: #111217;
+  --steam-surface-raised: #18191f;
+  --steam-border: #303139;
+  --steam-text: #f3f3f6;
+  --steam-muted: #a0a2ac;
+  --steam-accent: #f04155;
+  border: 1px solid #303139;
+  border-radius: 16px;
+  background: #101116;
+  box-shadow: 0 12px 32px rgba(0,0,0,.22);
+  overflow: hidden;
+}
+.steam-achievements__head {
+  align-items: center;
+  gap: 16px;
+  padding: 22px 23px 20px;
+  border-bottom-color: #2b2c34;
+  background: #17181e;
+  border-radius: 0;
+}
+.steam-achievements__eyebrow {
+  color: #ef586a;
+  font-size: .61rem;
+  letter-spacing: .11em;
+  font-weight: 750;
+}
+.steam-achievements__head h2 {
+  margin: 7px 0 6px;
+  font-size: clamp(1.4rem, 2.4vw, 1.8rem);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+  font-weight: 800;
+}
+.steam-achievements__head p {
+  font-size: .79rem;
+  line-height: 1.5;
+  color: #a6a7b1;
+  max-width: 380px;
+}
+.steam-achievements__score {
+  min-width: 112px;
+  padding: 1px 0 1px 16px;
+  border-left: 1px solid #383941;
+}
+.steam-achievements__score strong {
+  font-size: 2rem;
+  font-weight: 800;
+}
+.steam-achievements__score strong span {
+  color: #80838e;
+  font-size: .6em;
+}
+.steam-achievements__score small {
+  font-size: .57rem;
+  font-weight: 750;
+  color: #9e9fa9;
+  letter-spacing: .06em;
+}
+.steam-achievements__overview {
+  gap: 11px;
+  padding: 15px 19px;
+  background: transparent;
+  border-bottom: 1px solid #292b31;
+}
+.steam-achievements__progress-section,
+.steam-achievements__latest {
+  padding: 15px 16px;
+  border: 1px solid #303139;
+  border-radius: 10px;
+  background: #18191f;
+}
+.steam-achievements__progress-label strong {
+  color: #eeeef2;
+  font-size: .8rem;
+  font-weight: 700;
+}
+.steam-achievements__progress-label span {
+  color: #f1f1f3;
+  font-size: .87rem;
+  font-weight: 800;
+}
+.steam-achievements__progress {
+  height: 6px;
+  margin: 11px 0 9px;
+  border: 0;
+  border-radius: 999px;
+  background: #34343d;
+  box-shadow: none;
+}
+.steam-achievements__progress > span {
+  background: #ee3d54;
+  border-radius: 999px;
+  box-shadow: none;
+}
+.steam-achievements__progress-section p {
+  color: #a5a7b0;
+  font-size: .72rem;
+  line-height: 1.4;
+}
+.steam-achievements__latest-label {
+  color: #999aa5;
+  font-size: .61rem;
+  letter-spacing: .085em;
+}
+.steam-achievements__latest-content {
+  grid-template-columns: 42px minmax(0, 1fr) auto;
+  gap: 10px;
+  margin-top: 7px;
+}
+.steam-achievements__latest-content:hover strong { color: #ffb4be; }
+.steam-achievements__latest-content strong { font-size: .78rem; }
+.steam-achievements__latest-content small { color: #9a9da9; font-size: .69rem; }
+.steam-achievements__latest-content > span:last-child {
+  color: #8c8e99;
+  font-size: 1.3rem;
+}
+.steam-achievements__latest-medal {
+  width: 42px;
+  height: 42px;
+}
+.steam-achievements__latest-medal .iste-award-medallion { width: 41px; height: 41px; }
+.steam-achievements__toolbar { padding: 16px 19px 14px; }
+.steam-achievements__tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  border: 0;
+  padding: 4px;
+  border-radius: 9px;
+  background: #18191f;
+}
+.steam-achievements__tabs button {
+  justify-content: center;
+  min-width: 0;
+  gap: 5px;
+  padding: 9px 6px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: #a6a7af;
+  background: transparent;
+  font-size: .73rem;
+  font-weight: 650;
+  transition: background .15s ease, color .15s ease;
+}
+.steam-achievements__tabs button:hover {
+  background: #25262d;
+  color: #fff;
+}
+.steam-achievements__tabs button.is-active {
+  color: #fff;
+  background: #34313a;
+  border-color: #51414b;
+}
+.steam-achievements__tabs button span {
+  padding: 0;
+  background: transparent;
+  color: #bdc0c8;
+  font-size: .69rem;
+}
+.steam-achievements__tools { gap: 9px; margin-top: 12px; }
+.steam-achievements__search,
+.steam-achievements__sort select,
+.steam-achievements__view {
+  border-color: #373942;
+  border-radius: 8px;
+  background: #18191f;
+}
+.steam-achievements__search { height: 39px; }
+.steam-achievements__search input {
+  color: #f1f1f5;
+  font-size: .78rem;
+}
+.steam-achievements__search input::placeholder { color: #8d909d; }
+.steam-achievements__sort { color: #a6a7b1; }
+.steam-achievements__sort select { height: 39px; color: #e8e8ec; }
+.steam-achievements__view button[aria-pressed="true"] {
+  background: #3c3138;
+  color: #fff;
+}
+.steam-achievements__items,
+.steam-achievements__history {
+  gap: 8px;
+  padding: 0 19px 19px;
+}
+.steam-achievement {
+  min-height: 98px;
+  grid-template-columns: 65px minmax(0, 1fr) minmax(92px,max-content);
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #303139;
+  border-radius: 10px;
+  background: #191a20;
+  box-shadow: none;
+  transition: border-color .15s ease, background .15s ease;
+}
+.steam-achievement:hover {
+  transform: none;
+  border-color: #65535b;
+  background: #202027;
+}
+.steam-achievement__art,
+.steam-achievement__art .iste-award-medallion { width: 62px; height: 62px; }
+.steam-achievement__text strong {
+  font-size: .82rem;
+  font-weight: 750;
+}
+.steam-achievement__desc {
+  color: #a5a6b0;
+  font-size: .73rem;
+  line-height: 1.4;
+}
+.steam-achievement__type {
+  color: #dc909c;
+  font-size: .62rem;
+}
+.steam-achievement__unlocked {
+  color: #d7d7dd;
+  font-size: .64rem;
+}
+.steam-achievement__pending {
+  color: #888b97;
+  font-size: .64rem;
+}
+.steam-achievement__status small { color: #9b9da9; }
+.steam-achievement__chevron { color: #92929c; }
+.steam-achievement--locked { background: #15161a; opacity: .68; }
+.steam-achievement--locked:hover { background: #1a1b20; }
+.steam-achievements__items--grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.steam-achievements__items--grid .steam-achievement {
+  grid-template-columns: 58px minmax(0,1fr);
+  min-height: 140px;
+  padding: 12px;
+}
+.steam-achievements__items--grid .steam-achievement__art,
+.steam-achievements__items--grid .steam-achievement__art .iste-award-medallion {
+  width: 57px;
+  height: 57px;
+}
+.steam-achievements__history-entry {
+  background: #191a20;
+  border-color: #303139;
+  border-radius: 9px;
+}
+.steam-achievements__history-entry:hover {
+  background: #24242b;
+  border-color: #65535b;
+}
+.steam-achievements__history-details small { color: #a3a4ad; }
+.steam-achievements__state {
+  min-height: 96px;
+  margin: 0 19px 19px;
+  border: 1px dashed #42434b;
+  border-radius: 9px;
+  color: #b0b1ba;
+}
+.steam-achievements__state button {
+  background: #34252c;
+  border-color: #65404b;
+}
+.steam-achievements__notice {
+  margin: 14px 19px 0;
+  padding: 14px 16px;
+  border: 1px solid #59333c;
+  border-radius: 10px;
+  background: #24171d;
+  box-shadow: none;
+  text-align: left;
+}
+.steam-achievements__notice .iste-awards-notice-symbol {
+  font-size: 1.2rem;
+  filter: none;
+}
+.steam-achievements__notice strong { margin: 4px 0; font-size: .92rem; }
+.steam-achievements__notice p { font-size: .79rem; margin: 5px 0 10px; }
+.steam-achievements__notice button {
+  padding: 8px 13px;
+  background: #a92b40;
+  border-color: #bc4356;
+}
+.steam-achievements__admin {
+  margin: 0 19px 18px;
+  border-top-color: #383942;
+}
+.steam-achievements__admin select { background: #18191f; border-color: #393941; }
+.steam-achievements__admin button { background: #9d2639; border-color: #ba4053; }
+.steam-achievements__message { margin: 0 19px 18px; }
+.steam-achievements__backdrop {
+  background: rgba(0,0,0,.78);
+  backdrop-filter: blur(4px);
+}
+.steam-achievements__dialog {
+  border-color: #49414a;
+  border-radius: 14px;
+  background: #18191e;
+  box-shadow: 0 24px 70px #000a;
+}
+.steam-achievements__dialog-close {
+  background: #25262d;
+  border-color: #494a54;
+}
+.steam-achievements__dialog-close:hover { background: #35353d; }
+.steam-achievements__dialog-info > p { color: #bcbec8; }
+.steam-achievements__dialog-info .steam-achievements__eyebrow { color: #d88696; }
+.steam-achievements__dialog-result { border-top-color: #383942; }
+.steam-achievements__dialog-result strong { color: #dce3df; }
+.steam-achievements__dialog-result span { color: #a3a5ae; }
+.steam-achievements button:focus-visible,
+.steam-achievements input:focus-visible,
+.steam-achievements select:focus-visible {
+  outline-color: #ff7589;
+}
+@container iste-awards (max-width: 650px) {
+  .steam-achievements__head { padding: 19px 17px 17px; gap: 12px; }
+  .steam-achievements__score { min-width: 102px; padding-left: 12px; }
+  .steam-achievements__overview { grid-template-columns: 1fr; padding: 12px 15px; gap: 9px; }
+  .steam-achievements__progress-section,
+  .steam-achievements__latest { padding: 13px 14px; }
+  .steam-achievements__toolbar { padding: 13px 15px 12px; }
+  .steam-achievements__tabs button { padding: 9px 5px; font-size: .7rem; }
+  .steam-achievements__items,
+  .steam-achievements__history { padding: 0 15px 16px; }
+  .steam-achievements__items--grid { grid-template-columns: 1fr; }
+  .steam-achievements__notice { margin: 12px 15px 0; }
+  .steam-achievements__admin { margin: 0 15px 16px; }
+  .steam-achievements__state { margin: 0 15px 16px; }
+}
+@container iste-awards (max-width: 460px) {
+  .steam-achievements__head {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 17px 15px 16px;
+  }
+  .steam-achievements__heading { flex: 1 1 0; min-width: 0; }
+  .steam-achievements__eyebrow { font-size: .55rem; letter-spacing: .07em; }
+  .steam-achievements__head h2 { margin: 6px 0; font-size: 1.3rem; }
+  .steam-achievements__head p { font-size: .7rem; line-height: 1.45; }
+  .steam-achievements__score {
+    min-width: 0;
+    width: 86px;
+    flex: 0 0 86px;
+    padding: 3px 0 0 9px;
+    border-top: 0;
+    border-left: 1px solid #383941;
+    align-items: flex-end;
+    text-align: right;
+  }
+  .steam-achievements__score strong { font-size: 1.55rem; }
+  .steam-achievements__score small { margin-top: 6px; font-size: .53rem; }
+  .steam-achievements__tabs {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 4px;
+    padding: 4px;
+    border: 0;
+  }
+  .steam-achievements__tabs button { border: 1px solid transparent; padding: 8px 6px; }
+  .steam-achievements__tabs button.is-active { border-color: #51414b; }
+  .steam-achievements__tools { gap: 8px; }
+  .steam-achievements__search { flex: 1 1 100%; }
+  .steam-achievements__sort { flex: 1 1 auto; }
+  .steam-achievements__sort > span { display: none; }
+  .steam-achievements__sort select { width: 100%; }
+  .steam-achievement {
+    grid-template-columns: 51px minmax(0,1fr);
+    gap: 9px;
+    padding: 11px;
+    min-height: 88px;
+  }
+  .steam-achievement__art,
+  .steam-achievement__art .iste-award-medallion { width: 50px; height: 50px; }
+  .steam-achievement__status {
+    grid-column: 2;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    border: 0;
+    padding: 0;
+    gap: 6px;
+  }
+  .steam-achievement__chevron { display: none; }
+  .steam-achievement__desc { font-size: .68rem; }
+}
+@container iste-awards (max-width: 320px) {
+  .steam-achievements__head { gap: 8px; padding-inline: 12px; }
+  .steam-achievements__head h2 { font-size: 1.16rem; }
+  .steam-achievements__score { width: 74px; flex-basis: 74px; padding-left: 7px; }
+  .steam-achievements__score strong { font-size: 1.35rem; }
+  .steam-achievements__overview { padding-inline: 11px; }
+  .steam-achievements__toolbar { padding-inline: 11px; }
+  .steam-achievements__items,
+  .steam-achievements__history { padding-inline: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .steam-achievement { transition: none; }
+  .steam-achievements__tabs button { transition: none; }
+}
