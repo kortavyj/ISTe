@@ -179,13 +179,13 @@ export default function MemberAwards({ accountNumber, canManage, verificationTyp
     <section className="iste-awards steam-achievements" aria-label="Досягнення учасника ISTe">
       <header className="steam-achievements__head">
         <div className="steam-achievements__heading">
-          <span className="steam-achievements__eyebrow">ISTe / PROFILE ACHIEVEMENTS</span>
-          <h2><span aria-hidden="true">★</span> Досягнення</h2>
-          <p>Колекція нагород за участь, активність та особливі заслуги в ISTe.</p>
+          <span className="steam-achievements__eyebrow">ISTe / НАГОРОДИ</span>
+          <h2>Досягнення</h2>
+          <p>Нагороди за активність та внесок у спільноту ISTe.</p>
         </div>
         <div className="steam-achievements__score" aria-label={"Отримано " + earnedCount + " із " + totalCount + " нагород"}>
           <strong>{earnedCount}<span> / {totalCount}</span></strong>
-          <small>ВІДКРИТО НАГОРОД</small>
+          <small>ОТРИМАНО НАГОРОД</small>
         </div>
       </header>
 
