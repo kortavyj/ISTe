@@ -56,7 +56,7 @@
       "reason": "Сильнейшие показатели первых контактов",
       "confidence": 80,
       "roleSource": "FACEIT statistical inference",
-      "winRate": 51,
+      "winRate": null,
       "kd": 1.29
     },
     {
@@ -89,7 +89,7 @@
       "confidence": 62,
       "roleSource": "FACEIT statistical inference",
       "winRate": 50,
-      "kd": 1.04
+      "kd": 1.06
     },
     {
       "playerId": "2f447791-fb9c-43eb-b191-a04b51a17b1d",
@@ -104,7 +104,7 @@
       "reason": "Закреплённая роль основного состава ISTe",
       "confidence": 100,
       "roleSource": "ISTe manual roster override",
-      "winRate": 51,
+      "winRate": null,
       "kd": 1.08
     },
     {
@@ -121,7 +121,7 @@
       "confidence": 78,
       "roleSource": "FACEIT statistical inference",
       "winRate": 52,
-      "kd": 1.1
+      "kd": 1.11
     }
   ],
   "teamMatches": [
@@ -4509,5 +4509,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-12-17T07:04:19.147Z"
+  "updatedAt": "2026-12-17T14:11:50.394Z"
 }
