@@ -51,13 +51,13 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/vladikavkaz0",
       "level": 10,
-      "elo": 2429,
+      "elo": 2407,
       "role": "ENTRY",
       "reason": "Сильнейшие показатели первых контактов",
       "confidence": 80,
       "roleSource": "FACEIT statistical inference",
       "winRate": 51,
-      "kd": 1.25
+      "kd": 1.24
     },
     {
       "playerId": "e3a6472a-262c-4476-b17f-3901210a2c86",
@@ -4509,5 +4509,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-12-18T01:46:08.848Z"
+  "updatedAt": "2026-12-18T07:16:50.457Z"
 }
