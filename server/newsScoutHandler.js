@@ -54,7 +54,7 @@ export async function scanNewsOnce() {
 
   const { data: existingRows, error: existingError } = await client
     .from("news_posts")
-    .select("slug,content")
+    .select("slug,title,content,created_at")
     .order("created_at", { ascending: false })
     .limit(150);
   if (existingError) throw new Error("NEWS_SCOUT_EXISTING_LOOKUP_FAILED");
@@ -65,11 +65,24 @@ export async function scanNewsOnce() {
   let skipped = 0;
 
   for (const draft of selection.drafts) {
-    if (seenSlugs.has(draft.slug) || draft.matchIds.some(id => existingText.includes(id))) {
+    const [year, month, day] = draft.eventDay.split("-");
+    const dottedDate = day + "." + month + "." + year;
+    const isCoveredInEditorial = (existingRows || []).some(row => {
+      const text = String(row.title || "") + " " + String(row.content || "");
+      const lower = text.toLocaleLowerCase("uk-UA");
+      const opponentFound = lower.includes(draft.opponent.toLocaleLowerCase("uk-UA"));
+      const dateFound = text.includes(dottedDate) || text.includes(draft.eventDay);
+      const season = draft.competition.match(/S(\d{2})/i);
+      const seasonFound = season
+        ? (lower.includes("s" + season[1]) || lower.includes("season " + Number(season[1])))
+        : lower.includes("esea");
+      return opponentFound && dateFound && seasonFound;
+    });
+    if (seenSlugs.has(draft.slug) || draft.matchIds.some(id => existingText.includes(id)) || isCoveredInEditorial) {
       skipped++;
       continue;
     }
-    const { matchIds: _matchIds, ...payload } = draft;
+    const { matchIds: _matchIds, eventDay: _eventDay, opponent: _opponent, competition: _competition, ...payload } = draft;
     const { error } = await client.from("news_posts").insert({
       ...payload,
       author_id: ownerId,
