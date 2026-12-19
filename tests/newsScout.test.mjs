@@ -47,7 +47,7 @@ test("verified FACEIT cards become factual Ukrainian drafts, grouped by day/oppo
   assert.equal(selection.drafts[0].is_featured, false);
   assert.match(selection.drafts[0].title, /ISTe перемогла/);
   assert.match(selection.drafts[0].content, /2:0 за картами/);
-  assert.match(selection.drafts[0].content, /Автоматично підготовлено/);
+  assert.match(selection.drafts[0].content, /автоматично підготовлено/);
   assert.deepEqual(selection.drafts[0].matchIds, [first.matchId, second.matchId]);
   assert.deepEqual(createIsteNewsDrafts(makePayload([second, first]), { nowMs: NOW }).drafts[0].slug, selection.drafts[0].slug);
 });
