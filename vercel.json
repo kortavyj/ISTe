@@ -86,6 +86,10 @@
       "destination": "/api/tournaments?route=status-transition"
     },
     {
+      "source": "/api/news-scout",
+      "destination": "/api/owner?module=news-scout"
+    },
+    {
       "source": "/api/member-showcase",
       "destination": "/api/owner?module=showcase"
     },
@@ -166,5 +170,11 @@
       "destination": "/index.html"
     }
   ],
-  "ignoreCommand": "bash scripts/vercel-ignore-build.sh"
+  "ignoreCommand": "bash scripts/vercel-ignore-build.sh",
+  "crons": [
+    {
+      "path": "/api/news-scout",
+      "schedule": "0 8 * * *"
+    }
+  ]
 }
