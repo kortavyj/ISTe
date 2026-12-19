@@ -18,6 +18,7 @@ import rosterHandler from "../server/rosterHandler.js";
 import publicRosterHandler from "../server/publicRosterHandler.js";
 import publicTacticShareHandler from "../server/publicTacticShareHandler.js";
 import tacticsHandler from "../server/tacticsHandler.js";
+import newsScoutHandler from "../server/newsScoutHandler.js";
 
 const ALLOWED_ROLES = new Set([
   "user",
@@ -478,6 +479,10 @@ export default async function handler(request, response) {
     typeof rawModule === "string"
       ? rawModule.trim().toLowerCase()
       : "";
+
+  if (moduleName === "news-scout") {
+    return newsScoutHandler(request, response);
+  }
 
   if (moduleName === "showcase") {
     response.setHeader("Cache-Control", "private, no-store");
