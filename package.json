@@ -9,7 +9,8 @@
     "lint": "oxlint src",
     "preview": "vite preview",
     "faceit:update": "node scripts/update-faceit-stats.mjs",
-    "security:check": "node scripts/check-security.mjs && node --test tests/authRateLimitSecurity.test.js tests/avatarUploads.test.js tests/profileAppearance.test.js tests/memberShowcase.test.js"
+    "security:check": "node scripts/check-security.mjs && node --test tests/authRateLimitSecurity.test.js tests/avatarUploads.test.js tests/profileAppearance.test.js tests/memberShowcase.test.js && node --test tests/newsScout.test.mjs",
+    "news:scout:test": "node --test tests/newsScout.test.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.110.8",
