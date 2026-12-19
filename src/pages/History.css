@@ -440,3 +440,83 @@
 @media (prefers-reduced-motion: reduce) {
   .history-page a { transition: none !important; }
 }
+
+/* Founder profile — sourced biography and compact milestones */
+.history-timeline {
+  margin: 0 0 35px;
+  padding: 19px 18px 17px;
+  border: 1px solid #343039;
+  border-radius: 10px;
+  background: #141318;
+}
+.history-timeline h2 {
+  margin: 0 0 14px;
+  color: #d8d6df;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+}
+.history-timeline ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 19px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.history-timeline li {
+  display: flex;
+  align-items: baseline;
+  min-width: 0;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid #302b33;
+}
+.history-timeline li time {
+  flex: 0 0 35px;
+  color: #ed6075;
+  font-size: .76rem;
+  font-weight: 820;
+  font-variant-numeric: tabular-nums;
+}
+.history-timeline li > span {
+  min-width: 0;
+  color: #bec0c9;
+  font-size: .75rem;
+  line-height: 1.55;
+}
+.history-biography__source h3 {
+  margin: 19px 0 10px;
+  color: #d7d5dd;
+  font-size: .77rem;
+  font-weight: 750;
+}
+.history-biography__references {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.history-biography__references a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  padding: 4px 0;
+  color: #dfa1ac;
+  font-size: .77rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  text-underline-offset: 3px;
+}
+.history-biography__references a:hover { color: #ffc2ce; }
+.history-biography__references a span {
+  color: #af6773;
+  flex: 0 0 auto;
+}
+@media (max-width: 470px) {
+  .history-timeline { padding: 16px 14px; }
+  .history-timeline ol { grid-template-columns: 1fr; }
+  .history-timeline li { padding: 8px 0; }
+}
