@@ -134,6 +134,14 @@ const COPY = {
           "Під псевдонімом Kortavyj Євгеній також займається ігровими трансляціями та створенням контенту. Відкриті записи Twitch фіксують, зокрема, трансляції матчів ISTe в межах UESF Ukrainian Championship 2026.",
           "Довгострокова мета Євгенія — розвивати ISTe як спільноту, у якій гравці можуть удосконалювати майстерність, знаходити команду, брати участь у змаганнях і бути частиною спільного проєкту."
         ]
+      },
+      {
+        "id": "personal",
+        "number": "08",
+        "heading": "Особисте життя",
+        "paragraphs": [
+          "Євгеній Лапін проживає у місті Дніпро, Україна. Перебуває у стосунках із Крістіною Денисівною Антоненко."
+        ]
       }
     ],
     "linksHeading": "Пов’язані матеріали",
@@ -305,6 +313,14 @@ const COPY = {
           "Под ником Kortavyj Евгений занимается стримингом и созданием контента. В публичных записях Twitch есть в том числе трансляции матчей ISTe в рамках UESF Ukrainian Championship 2026.",
           "Его долгосрочная цель — развивать ISTe как сообщество, где игроки могут совершенствовать навыки, находить команду, участвовать в соревнованиях и строить общую историю."
         ]
+      },
+      {
+        "id": "personal",
+        "number": "08",
+        "heading": "Личная жизнь",
+        "paragraphs": [
+          "Евгений Лапин проживает в городе Днепр, Украина. Состоит в отношениях с Кристиной Денисовной Антоненко."
+        ]
       }
     ],
     "linksHeading": "Связанные материалы",
@@ -475,6 +491,14 @@ const COPY = {
         "paragraphs": [
           "Under the Kortavyj name, Yevhenii also produces gaming content and streams. Public Twitch records include ISTe matches from the UESF Ukrainian Championship 2026.",
           "His long-term goal is to develop ISTe as a community in which players can improve, find teammates, compete and build a shared history."
+        ]
+      },
+      {
+        "id": "personal",
+        "number": "08",
+        "heading": "Personal life",
+        "paragraphs": [
+          "Yevhenii Lapin lives in Dnipro, Ukraine. He is in a relationship with Krystyna Denysivna Antonenko."
         ]
       }
     ],
