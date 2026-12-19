@@ -6,198 +6,519 @@ import founderPhoto from "../assets/history/evgeniy_kortavyj.webp";
 import "./History.css";
 
 const COPY = {
-  uk: {
-    breadcrumb: "Команда та керівництво",
-    label: "БІОГРАФІЧНА ДОВІДКА / ISTe",
-    name: "Євгеній «Kortavyj»",
-    role: "Засновник і власник ISTe",
-    introduction: "Євгеній, відомий в інтернеті як Kortavyj, — засновник і власник ISTe. Його проєкт поєднує кіберспорт, ігрову спільноту, стримінг, музику та створення контенту.",
-    contents: "Зміст",
-    infobox: "Основні відомості",
-    portrait: "Євгеній Kortavyj, засновник ISTe",
-    portraitCaption: "Євгеній «Kortavyj»",
-    details: [
-      ["Ім’я", "Євгеній"],
-      ["Відомий як", "Kortavyj"],
-      ["Роль", "Засновник і власник ISTe"],
-      ["Місто", "Дніпро, Україна"],
-      ["Напрями", "Кіберспорт, стримінг, музика, медіа"],
+  "uk": {
+    "breadcrumb": "Засновники та керівництво",
+    "label": "БІОГРАФІЯ ЗАСНОВНИКА / ISTe",
+    "name": "Лапін Євгеній Олександрович",
+    "role": "Kortavyj · Засновник і співкерівник ISTe",
+    "introduction": "Євгеній Олександрович Лапін, відомий під псевдонімом Kortavyj, — засновник кіберспортивної організації ISTe. Із 2022 року він розвиває проєкт, що пройшов шлях від невеликої команди Counter-Strike до організації з власними цифровими сервісами, медіа та спільнотою. У відновленій ISTe відповідає за технічні рішення й маркетинг.",
+    "contents": "Зміст",
+    "infobox": "Основні відомості",
+    "portrait": "Євгеній Лапін (Kortavyj), засновник ISTe",
+    "portraitCaption": "Євгеній Лапін · Kortavyj",
+    "details": [
+      [
+        "Повне ім’я",
+        "Лапін Євгеній Олександрович"
+      ],
+      [
+        "Псевдонім",
+        "Kortavyj"
+      ],
+      [
+        "Місто",
+        "Дніпро, Україна"
+      ],
+      [
+        "Організація",
+        "ISTe / ISTesport"
+      ],
+      [
+        "Заснування ISTe",
+        "2022 рік"
+      ],
+      [
+        "Роль",
+        "Засновник і співкерівник"
+      ],
+      [
+        "Відповідальність",
+        "Технології та маркетинг"
+      ]
     ],
-    sections: [
-      {
-        id: "biography",
-        number: "01",
-        heading: "Біографічні відомості",
-        paragraphs: [
-          "Євгеній живе у Дніпрі, Україна. Інтерес до змагальних ігор, стримінгу, музики та створення контенту поступово привів його до ідеї власного кіберспортивного проєкту.",
-          "Під ніком Kortavyj він розвиває свою медійну діяльність і працює над ISTe як окремим проєктом із впізнаваним стилем та власною спільнотою.",
-        ],
-      },
-      {
-        id: "iste",
-        number: "02",
-        heading: "Заснування та розвиток ISTe",
-        paragraphs: [
-          "ISTe виникла з прагнення створити не лише склад для змагань, а й простір, який об’єднує гравців, глядачів та авторів контенту.",
-          "Євгеній бере участь у розвитку проєкту, формуванні команди, підготовці новин, турнірів та медійних матеріалів. ISTe має власний сайт, команду та офіційні канали зв’язку.",
-        ],
-      },
-      {
-        id: "activity",
-        number: "03",
-        heading: "Діяльність",
-        paragraphs: [
-          "Основні напрями його роботи в ISTe — організація командних процесів, розвиток спільноти та медіа, підготовка інформаційних матеріалів і підтримка кіберспортивних ініціатив.",
-          "Поза роботою над командою Євгеній також займається стримінгом, музикою та створенням контенту.",
-        ],
-      },
-      {
-        id: "vision",
-        number: "04",
-        heading: "Бачення проєкту",
-        paragraphs: [
-          "Мета засновника — розвивати ISTe як кіберспортивну спільноту, де гравці можуть вдосконалюватися, знаходити команду, брати участь у змаганнях і створювати спільну історію.",
-        ],
-      },
+    "timelineLabel": "Ключові етапи",
+    "timeline": [
+      [
+        "2019",
+        "Перший комп’ютер і Counter-Strike"
+      ],
+      [
+        "2022",
+        "Створення ISTe"
+      ],
+      [
+        "2024",
+        "Приєднання Mo1say"
+      ],
+      [
+        "2025",
+        "Призупинення роботи"
+      ],
+      [
+        "2026",
+        "Відродження ISTe"
+      ]
     ],
-    linksHeading: "Пов’язані матеріали",
-    related: [
-      { label: "Команда ISTe", to: "/team", detail: "Основний та академічний склади" },
-      { label: "Новини ISTe", to: "/news", detail: "Події та результати команди" },
-      { label: "Партнери ISTe", to: "/partners", detail: "Офіційні співпраці" },
+    "sections": [
+      {
+        "id": "beginnings",
+        "number": "01",
+        "heading": "Початок захоплення кіберспортом",
+        "paragraphs": [
+          "У 2019 році в Євгенія з’явився перший власний комп’ютер. Однією з перших ігор стала Counter-Strike. Звичайне захоплення поступово перетворилося на щоденну практику: він багато грав, удосконалював навички та знайомився зі змагальною стороною гри.",
+          "Згодом Євгеній перейшов на платформу FACEIT. Досвід командних матчів і бажання виступати разом з іншими гравцями стали передумовами створення власного колективу."
+        ]
+      },
+      {
+        "id": "founding",
+        "number": "02",
+        "heading": "Заснування ISTe (2022)",
+        "paragraphs": [
+          "У 2022 році Євгеній зібрав першу команду ISTe, вирішивши спробувати себе не лише як гравець, а і як організатор кіберспортивного колективу. На початковому етапі це був невеликий проєкт, об’єднаний інтересом до Counter-Strike та командних змагань.",
+          "Перші роки принесли як успішні виступи, так і невдачі. Зміни складу, пошук взаєморозуміння та організаційний досвід поступово визначили подальший напрям розвитку ISTe."
+        ]
+      },
+      {
+        "id": "growth",
+        "number": "03",
+        "heading": "Розвиток і перерва (2024–2025)",
+        "paragraphs": [
+          "У 2024 році до ISTe приєднався Михайло, відомий під псевдонімом Mo1say. Він став співзасновником проєкту та долучився до наступного етапу розвитку команди.",
+          "Упродовж 2024–2025 років ISTe розширювала свою діяльність і продовжувала брати участь у змаганнях. Проте у 2025 році через складні життєві обставини Євгеній ухвалив рішення призупинити роботу організації. Ця пауза завершила перший етап історії ISTe."
+        ]
+      },
+      {
+        "id": "return",
+        "number": "04",
+        "heading": "Відродження організації (2026)",
+        "paragraphs": [
+          "У 2026 році Євгеній вирішив відновити ISTe. Метою стало не просто повернення до матчів, а створення стійкішої організаційної структури з технічною інфраструктурою, власними інформаційними ресурсами та впізнаваною айдентикою.",
+          "До відновленого проєкту він запросив Павла як співзасновника та співкерівника. Павло взяв на себе роль куратора ігрового напряму, тоді як Євгеній зосередився на технологіях, цифрових рішеннях і маркетингу. Біографію Павла буде підготовлено окремо.",
+          "Із невеликого командного проєкту ISTe почала перетворюватися на ширшу кіберспортивну організацію з власним сайтом, медійними каналами та інструментами для взаємодії зі спільнотою."
+        ]
+      },
+      {
+        "id": "work",
+        "number": "05",
+        "heading": "Технічна та маркетингова діяльність",
+        "paragraphs": [
+          "У ISTe Євгеній відповідає за технічний розвиток, зокрема вебсайт, цифрову інфраструктуру, автоматизацію робочих процесів та підтримку онлайн-сервісів.",
+          "Ще один напрям його роботи — маркетинг: представлення організації в інформаційному просторі, розвиток бренду, підготовка новин і цифрового контенту. Такий розподіл обов’язків дає змогу поєднувати управління командним проєктом з розробкою власних технологічних інструментів."
+        ]
+      },
+      {
+        "id": "results",
+        "number": "06",
+        "heading": "Кіберспортивні досягнення ISTe",
+        "paragraphs": [
+          "За словами засновника, у 2025–2026 роках команда неодноразово перемагала на турнірах Normal Competitive. Перелік цих змагань і результати можуть бути доповнені після отримання архівних посилань.",
+          "13 грудня 2026 року ISTe перемогла wczutkaTV з рахунком 3:0 у фінальному протистоянні плей-оф ESEA Season 59 Europe Open10 B. Результат приніс команді перемогу у своїй групі дивізіону Open10, а не титул чемпіона всієї Європи.",
+          "Виступи на ESEA стали важливою частиною нового етапу ISTe після відновлення організації у 2026 році."
+        ]
+      },
+      {
+        "id": "media",
+        "number": "07",
+        "heading": "Медіа та подальший розвиток",
+        "paragraphs": [
+          "Під псевдонімом Kortavyj Євгеній також займається ігровими трансляціями та створенням контенту. Відкриті записи Twitch фіксують, зокрема, трансляції матчів ISTe в межах UESF Ukrainian Championship 2026.",
+          "Довгострокова мета Євгенія — розвивати ISTe як спільноту, у якій гравці можуть удосконалювати майстерність, знаходити команду, брати участь у змаганнях і бути частиною спільного проєкту."
+        ]
+      }
     ],
-    sourceTitle: "Про джерело",
-    sourceText: "Цю біографічну довідку підготовлено на основі офіційних матеріалів ISTe. Вона не є незалежною енциклопедичною статтею.",
-    contact: "Зв’язатися з ISTe",
+    "linksHeading": "Пов’язані матеріали",
+    "related": [
+      {
+        "label": "Склад ISTe",
+        "to": "/team",
+        "detail": "Основна команда та академія"
+      },
+      {
+        "label": "Новини ISTe",
+        "to": "/news",
+        "detail": "Турнірні результати та події"
+      },
+      {
+        "label": "Партнери ISTe",
+        "to": "/partners",
+        "detail": "Офіційні співпраці"
+      }
+    ],
+    "sourceTitle": "Про джерела",
+    "sourceText": "Історію заснування, зміни керівництва та особисту біографію викладено зі слів Євгенія Лапіна. Публічні результати матчів і трансляцій можна перевірити за посиланнями нижче. Це офіційна сторінка організації, а не незалежна стаття Вікіпедії.",
+    "sourcesHeading": "Публічні джерела",
+    "sources": [
+      {
+        "label": "ESEA Tracker — результати ISTe",
+        "url": "https://eseatracker.ru/en/teams/iste/matches"
+      },
+      {
+        "label": "ESEA Tracker — фінал ISTe проти wczutkaTV",
+        "url": "https://eseatracker.ru/en/match/1-e69a844a-6edf-4630-9f5a-dac5b8b42631/iste-vs-wczutkatv"
+      },
+      {
+        "label": "Twitch — Kortavyj",
+        "url": "https://www.twitch.tv/kortavyj"
+      },
+      {
+        "label": "TwitchMetrics — записи трансляцій Kortavyj",
+        "url": "https://www.twitchmetrics.net/c/953211566-kortavyj/streams"
+      }
+    ],
+    "contact": "Зв’язатися з ISTe"
   },
-  ru: {
-    breadcrumb: "Команда и руководство",
-    label: "БИОГРАФИЧЕСКАЯ СПРАВКА / ISTe",
-    name: "Евгений «Kortavyj»",
-    role: "Основатель и владелец ISTe",
-    introduction: "Евгений, известный в интернете как Kortavyj, — основатель и владелец ISTe. Его проект объединяет киберспорт, игровое сообщество, стриминг, музыку и создание контента.",
-    contents: "Содержание",
-    infobox: "Основные сведения",
-    portrait: "Евгений Kortavyj, основатель ISTe",
-    portraitCaption: "Евгений «Kortavyj»",
-    details: [
-      ["Имя", "Евгений"],
-      ["Известен как", "Kortavyj"],
-      ["Роль", "Основатель и владелец ISTe"],
-      ["Город", "Днепр, Украина"],
-      ["Направления", "Киберспорт, стриминг, музыка, медиа"],
+  "ru": {
+    "breadcrumb": "Основатели и руководство",
+    "label": "БИОГРАФИЯ ОСНОВАТЕЛЯ / ISTe",
+    "name": "Лапин Евгений Александрович",
+    "role": "Kortavyj · Основатель и соруководитель ISTe",
+    "introduction": "Евгений Александрович Лапин, известный под ником Kortavyj, — основатель киберспортивной организации ISTe. С 2022 года он развивает проект, прошедший путь от небольшой команды Counter-Strike до организации с собственными цифровыми сервисами, медиа и сообществом. В возрождённой ISTe отвечает за техническую часть и маркетинг.",
+    "contents": "Содержание",
+    "infobox": "Основные сведения",
+    "portrait": "Евгений Лапин (Kortavyj), основатель ISTe",
+    "portraitCaption": "Евгений Лапин · Kortavyj",
+    "details": [
+      [
+        "Полное имя",
+        "Лапин Евгений Александрович"
+      ],
+      [
+        "Псевдоним",
+        "Kortavyj"
+      ],
+      [
+        "Город",
+        "Днепр, Украина"
+      ],
+      [
+        "Организация",
+        "ISTe / ISTesport"
+      ],
+      [
+        "Основание ISTe",
+        "2022 год"
+      ],
+      [
+        "Роль",
+        "Основатель и соруководитель"
+      ],
+      [
+        "Ответственность",
+        "Технологии и маркетинг"
+      ]
     ],
-    sections: [
-      {
-        id: "biography",
-        number: "01",
-        heading: "Биографические сведения",
-        paragraphs: [
-          "Евгений живёт в Днепре, Украина. Интерес к соревновательным играм, стримингу, музыке и созданию контента постепенно привёл его к идее собственного киберспортивного проекта.",
-          "Под ником Kortavyj он развивает медийную деятельность и работает над ISTe как самостоятельным проектом с узнаваемым стилем и собственным сообществом.",
-        ],
-      },
-      {
-        id: "iste",
-        number: "02",
-        heading: "Основание и развитие ISTe",
-        paragraphs: [
-          "ISTe появилась из желания создать не только состав для соревнований, но и пространство, объединяющее игроков, зрителей и авторов контента.",
-          "Евгений участвует в развитии проекта, формировании команды, подготовке новостей, турниров и медиаматериалов. У ISTe есть собственный сайт, команда и официальные каналы связи.",
-        ],
-      },
-      {
-        id: "activity",
-        number: "03",
-        heading: "Деятельность",
-        paragraphs: [
-          "Основные направления его работы в ISTe — организация командных процессов, развитие сообщества и медиа, подготовка информационных материалов и поддержка киберспортивных инициатив.",
-          "Помимо работы над командой, Евгений также занимается стримингом, музыкой и созданием контента.",
-        ],
-      },
-      {
-        id: "vision",
-        number: "04",
-        heading: "Взгляд на развитие проекта",
-        paragraphs: [
-          "Цель основателя — развивать ISTe как киберспортивное сообщество, в котором игроки могут совершенствоваться, находить команду, участвовать в соревнованиях и создавать общую историю.",
-        ],
-      },
+    "timelineLabel": "Ключевые этапы",
+    "timeline": [
+      [
+        "2019",
+        "Первый компьютер и Counter-Strike"
+      ],
+      [
+        "2022",
+        "Создание ISTe"
+      ],
+      [
+        "2024",
+        "Присоединение Mo1say"
+      ],
+      [
+        "2025",
+        "Пауза в работе"
+      ],
+      [
+        "2026",
+        "Возрождение ISTe"
+      ]
     ],
-    linksHeading: "Связанные материалы",
-    related: [
-      { label: "Команда ISTe", to: "/team", detail: "Основной и академический составы" },
-      { label: "Новости ISTe", to: "/news", detail: "События и результаты команды" },
-      { label: "Партнёры ISTe", to: "/partners", detail: "Официальное сотрудничество" },
+    "sections": [
+      {
+        "id": "beginnings",
+        "number": "01",
+        "heading": "Начало пути в киберспорте",
+        "paragraphs": [
+          "В 2019 году у Евгения появился первый собственный компьютер. Одной из первых игр стала Counter-Strike. Со временем увлечение превратилось в ежедневную практику: он много играл, улучшал навыки и погружался в соревновательную сторону игры.",
+          "Позже Евгений перешёл на платформу FACEIT. Опыт командных матчей и желание выступать вместе с другими игроками стали основой для создания собственного коллектива."
+        ]
+      },
+      {
+        "id": "founding",
+        "number": "02",
+        "heading": "Основание ISTe (2022)",
+        "paragraphs": [
+          "В 2022 году Евгений собрал первую команду ISTe, решив попробовать себя не только в роли игрока, но и в качестве организатора киберспортивного коллектива. Изначально это был небольшой проект, объединённый интересом к Counter-Strike и командным соревнованиям.",
+          "Первые годы принесли как успешные выступления, так и неудачи. Смена состава, поиск взаимодействия и организационный опыт помогли определить дальнейший путь ISTe."
+        ]
+      },
+      {
+        "id": "growth",
+        "number": "03",
+        "heading": "Развитие и перерыв (2024–2025)",
+        "paragraphs": [
+          "В 2024 году к ISTe присоединился Михаил, известный под ником Mo1say. Он стал сооснователем проекта и участвовал в следующем этапе развития команды.",
+          "В 2024–2025 годах ISTe продолжала расширяться и участвовать в соревнованиях. Но в 2025 году из-за сложных жизненных обстоятельств Евгений решил приостановить деятельность организации."
+        ]
+      },
+      {
+        "id": "return",
+        "number": "04",
+        "heading": "Возрождение организации (2026)",
+        "paragraphs": [
+          "В 2026 году Евгений решил восстановить ISTe. Целью было не только возвращение к матчам, но и создание более устойчивой структуры с технической инфраструктурой, информационными ресурсами и узнаваемым оформлением.",
+          "К возрождённому проекту он пригласил Павла в качестве сооснователя и соруководителя. Павел стал куратором игрового направления, а Евгений сосредоточился на технологиях, цифровых решениях и маркетинге. Отдельная биография Павла будет подготовлена позже.",
+          "Из небольшой команды ISTe начала развиваться в более широкую киберспортивную организацию с собственным сайтом, медиа и инструментами для сообщества."
+        ]
+      },
+      {
+        "id": "work",
+        "number": "05",
+        "heading": "Техническая и маркетинговая деятельность",
+        "paragraphs": [
+          "В ISTe Евгений отвечает за техническое развитие: сайт, цифровую инфраструктуру, автоматизацию процессов и сопровождение онлайн-сервисов.",
+          "Также он занимается маркетингом, информационным представлением организации, развитием бренда, подготовкой новостей и цифрового контента."
+        ]
+      },
+      {
+        "id": "results",
+        "number": "06",
+        "heading": "Киберспортивные достижения ISTe",
+        "paragraphs": [
+          "По словам основателя, в 2025–2026 годах команда неоднократно побеждала на турнирах Normal Competitive. Список соревнований будет дополнен после получения архивных результатов.",
+          "13 декабря 2026 года ISTe победила wczutkaTV со счётом 3:0 в финальной серии плей-офф ESEA Season 59 Europe Open10 B. Это победа в своей группе дивизиона Open10, а не чемпионство во всей Европе.",
+          "Выступления на ESEA стали важной частью нового этапа проекта после восстановления ISTe в 2026 году."
+        ]
+      },
+      {
+        "id": "media",
+        "number": "07",
+        "heading": "Медиа и планы развития",
+        "paragraphs": [
+          "Под ником Kortavyj Евгений занимается стримингом и созданием контента. В публичных записях Twitch есть в том числе трансляции матчей ISTe в рамках UESF Ukrainian Championship 2026.",
+          "Его долгосрочная цель — развивать ISTe как сообщество, где игроки могут совершенствовать навыки, находить команду, участвовать в соревнованиях и строить общую историю."
+        ]
+      }
     ],
-    sourceTitle: "Об источнике",
-    sourceText: "Эта биографическая справка подготовлена на основе официальных материалов ISTe. Она не является независимой энциклопедической статьёй.",
-    contact: "Связаться с ISTe",
+    "linksHeading": "Связанные материалы",
+    "related": [
+      {
+        "label": "Состав ISTe",
+        "to": "/team",
+        "detail": "Основная команда и академия"
+      },
+      {
+        "label": "Новости ISTe",
+        "to": "/news",
+        "detail": "Турнирные результаты и события"
+      },
+      {
+        "label": "Партнёры ISTe",
+        "to": "/partners",
+        "detail": "Официальное сотрудничество"
+      }
+    ],
+    "sourceTitle": "Об источниках",
+    "sourceText": "История основания, изменения руководства и биографические сведения изложены со слов Евгения Лапина. Результаты матчей и стримов можно проверить по публичным ссылкам. Это официальная страница организации, а не независимая статья Википедии.",
+    "sourcesHeading": "Публичные источники",
+    "sources": [
+      {
+        "label": "ESEA Tracker — результаты ISTe",
+        "url": "https://eseatracker.ru/en/teams/iste/matches"
+      },
+      {
+        "label": "ESEA Tracker — финал против wczutkaTV",
+        "url": "https://eseatracker.ru/en/match/1-e69a844a-6edf-4630-9f5a-dac5b8b42631/iste-vs-wczutkatv"
+      },
+      {
+        "label": "Twitch — Kortavyj",
+        "url": "https://www.twitch.tv/kortavyj"
+      },
+      {
+        "label": "TwitchMetrics — записи трансляций",
+        "url": "https://www.twitchmetrics.net/c/953211566-kortavyj/streams"
+      }
+    ],
+    "contact": "Связаться с ISTe"
   },
-  en: {
-    breadcrumb: "Team and leadership",
-    label: "BIOGRAPHICAL PROFILE / ISTe",
-    name: "Yevhenii “Kortavyj”",
-    role: "Founder and owner of ISTe",
-    introduction: "Yevhenii, known online as Kortavyj, is the founder and owner of ISTe. His project brings together esports, a gaming community, streaming, music and content creation.",
-    contents: "Contents",
-    infobox: "At a glance",
-    portrait: "Yevhenii Kortavyj, founder of ISTe",
-    portraitCaption: "Yevhenii “Kortavyj”",
-    details: [
-      ["Name", "Yevhenii"],
-      ["Known as", "Kortavyj"],
-      ["Role", "Founder and owner of ISTe"],
-      ["City", "Dnipro, Ukraine"],
-      ["Focus", "Esports, streaming, music, media"],
+  "en": {
+    "breadcrumb": "Founders and leadership",
+    "label": "FOUNDER BIOGRAPHY / ISTe",
+    "name": "Yevhenii Oleksandrovych Lapin",
+    "role": "Kortavyj · Founder and co-lead of ISTe",
+    "introduction": "Yevhenii Oleksandrovych Lapin, known online as Kortavyj, founded the ISTe esports organization. Since 2022, he has developed it from a small Counter-Strike team into an organization with digital services, media and a community. He oversees technical development and marketing.",
+    "contents": "Contents",
+    "infobox": "At a glance",
+    "portrait": "Yevhenii Lapin (Kortavyj), founder of ISTe",
+    "portraitCaption": "Yevhenii Lapin · Kortavyj",
+    "details": [
+      [
+        "Full name",
+        "Yevhenii Oleksandrovych Lapin"
+      ],
+      [
+        "Alias",
+        "Kortavyj"
+      ],
+      [
+        "Based in",
+        "Dnipro, Ukraine"
+      ],
+      [
+        "Organization",
+        "ISTe / ISTesport"
+      ],
+      [
+        "ISTe founded",
+        "2022"
+      ],
+      [
+        "Role",
+        "Founder and co-lead"
+      ],
+      [
+        "Focus",
+        "Technology and marketing"
+      ]
     ],
-    sections: [
-      {
-        id: "biography",
-        number: "01",
-        heading: "Background",
-        paragraphs: [
-          "Yevhenii lives in Dnipro, Ukraine. His interest in competitive games, streaming, music and content creation gradually led him to establish his own esports project.",
-          "Under the name Kortavyj, he develops his media activities and works on ISTe as an independent project with a recognizable visual identity and community.",
-        ],
-      },
-      {
-        id: "iste",
-        number: "02",
-        heading: "Founding and developing ISTe",
-        paragraphs: [
-          "ISTe grew from an ambition to create more than a competitive roster: a space bringing together players, viewers and content creators.",
-          "Yevhenii works on the project's development, team building, news, tournaments and media content. ISTe has its own website, team and official communication channels.",
-        ],
-      },
-      {
-        id: "activity",
-        number: "03",
-        heading: "Activities",
-        paragraphs: [
-          "His work at ISTe focuses on team operations, community and media development, preparing updates and supporting esports initiatives.",
-          "Alongside his work on the team, Yevhenii is also involved in streaming, music and content creation.",
-        ],
-      },
-      {
-        id: "vision",
-        number: "04",
-        heading: "Vision",
-        paragraphs: [
-          "The founder aims to grow ISTe into an esports community where players can improve, find teammates, compete and build a shared history.",
-        ],
-      },
+    "timelineLabel": "Key milestones",
+    "timeline": [
+      [
+        "2019",
+        "First computer and Counter-Strike"
+      ],
+      [
+        "2022",
+        "ISTe is founded"
+      ],
+      [
+        "2024",
+        "Mo1say joins"
+      ],
+      [
+        "2025",
+        "Operations paused"
+      ],
+      [
+        "2026",
+        "ISTe returns"
+      ]
     ],
-    linksHeading: "Related pages",
-    related: [
-      { label: "ISTe team", to: "/team", detail: "Main and academy rosters" },
-      { label: "ISTe news", to: "/news", detail: "Team news and results" },
-      { label: "ISTe partners", to: "/partners", detail: "Official collaborations" },
+    "sections": [
+      {
+        "id": "beginnings",
+        "number": "01",
+        "heading": "Getting into esports",
+        "paragraphs": [
+          "Yevhenii got his first computer in 2019. Counter-Strike was among his first games, and a casual interest soon turned into regular competitive practice.",
+          "He later moved to FACEIT, where team-based competition inspired him to create a roster of his own."
+        ]
+      },
+      {
+        "id": "founding",
+        "number": "02",
+        "heading": "Founding ISTe (2022)",
+        "paragraphs": [
+          "In 2022, Yevhenii established the first ISTe team, taking on an organizing role alongside his interest in playing Counter-Strike. It began as a small group of players who wanted to compete together.",
+          "Early seasons featured both successes and setbacks, including roster changes and the challenge of building consistent teamwork."
+        ]
+      },
+      {
+        "id": "growth",
+        "number": "03",
+        "heading": "Growth and a break (2024–2025)",
+        "paragraphs": [
+          "In 2024, Mykhailo, known as Mo1say, joined ISTe and became a co-founder, taking part in the team's next phase of development.",
+          "Through 2024 and 2025, the project continued to grow and compete. In 2025, however, Yevhenii paused operations due to difficult personal circumstances."
+        ]
+      },
+      {
+        "id": "return",
+        "number": "04",
+        "heading": "Reviving ISTe (2026)",
+        "paragraphs": [
+          "Yevhenii revived ISTe in 2026 with the aim of creating a stronger organizational structure, technical infrastructure and dedicated media channels.",
+          "He invited Pavlo to join as a co-founder and co-lead of the revived project. Pavlo took responsibility for the competitive side, while Yevhenii focused on technology, digital systems and marketing. A separate profile of Pavlo is planned.",
+          "From its small-team origins, ISTe began growing into a broader esports organization with its own website, media channels and community tools."
+        ]
+      },
+      {
+        "id": "work",
+        "number": "05",
+        "heading": "Technology and marketing",
+        "paragraphs": [
+          "At ISTe, Yevhenii is responsible for technical development, including the website, digital infrastructure, workflow automation and online services.",
+          "His marketing work includes communicating team news, developing the brand and producing digital content."
+        ]
+      },
+      {
+        "id": "results",
+        "number": "06",
+        "heading": "ISTe competitive results",
+        "paragraphs": [
+          "According to the founder, ISTe recorded multiple wins in Normal Competitive tournaments during 2025–2026. Those results can be documented more fully when archived records are available.",
+          "On December 13, 2026, ISTe defeated wczutkaTV 3–0 in the ESEA Season 59 Europe Open10 B playoff final. The achievement was a victory in its Open10 B group, not an overall European championship.",
+          "These ESEA results marked an important milestone following the team's return in 2026."
+        ]
+      },
+      {
+        "id": "media",
+        "number": "07",
+        "heading": "Media and future direction",
+        "paragraphs": [
+          "Under the Kortavyj name, Yevhenii also produces gaming content and streams. Public Twitch records include ISTe matches from the UESF Ukrainian Championship 2026.",
+          "His long-term goal is to develop ISTe as a community in which players can improve, find teammates, compete and build a shared history."
+        ]
+      }
     ],
-    sourceTitle: "Source note",
-    sourceText: "This biographical profile is based on ISTe's own official materials. It is not an independently sourced encyclopedia article.",
-    contact: "Contact ISTe",
-  },
+    "linksHeading": "Related pages",
+    "related": [
+      {
+        "label": "ISTe roster",
+        "to": "/team",
+        "detail": "Main team and academy"
+      },
+      {
+        "label": "ISTe news",
+        "to": "/news",
+        "detail": "Matches and organizational updates"
+      },
+      {
+        "label": "ISTe partners",
+        "to": "/partners",
+        "detail": "Official collaborations"
+      }
+    ],
+    "sourceTitle": "About the sources",
+    "sourceText": "The founding story, leadership history and personal biography are based on Yevhenii Lapin's account. Match results and broadcasts can be checked through the public sources below. This is an official organization profile, not an independently researched Wikipedia article.",
+    "sourcesHeading": "Public sources",
+    "sources": [
+      {
+        "label": "ESEA Tracker — ISTe results",
+        "url": "https://eseatracker.ru/en/teams/iste/matches"
+      },
+      {
+        "label": "ESEA Tracker — final vs wczutkaTV",
+        "url": "https://eseatracker.ru/en/match/1-e69a844a-6edf-4630-9f5a-dac5b8b42631/iste-vs-wczutkatv"
+      },
+      {
+        "label": "Twitch — Kortavyj",
+        "url": "https://www.twitch.tv/kortavyj"
+      },
+      {
+        "label": "TwitchMetrics — past broadcasts",
+        "url": "https://www.twitchmetrics.net/c/953211566-kortavyj/streams"
+      }
+    ],
+    "contact": "Contact ISTe"
+  }
 };
 
 export default function History() {
@@ -234,13 +555,21 @@ export default function History() {
                   </a>
                 </li>
               ))}
-              <li><a href="#related"><span aria-hidden="true">05</span>{copy.linksHeading}</a></li>
+              <li><a href="#related"><span aria-hidden="true">{String(copy.sections.length + 1).padStart(2, "0")}</span>{copy.linksHeading}</a></li>
             </ol>
             <div className="history-contents__brand" aria-hidden="true">ISTe<span>.</span></div>
           </nav>
 
           <article className="history-biography">
             <p className="history-biography__lead">{copy.introduction}</p>
+            <section className="history-timeline" aria-label={copy.timelineLabel}>
+              <h2>{copy.timelineLabel}</h2>
+              <ol>
+                {copy.timeline.map(([year, event]) => (
+                  <li key={year}><time>{year}</time><span>{event}</span></li>
+                ))}
+              </ol>
+            </section>
             {copy.sections.map((section) => (
               <section className="history-biography__section" id={section.id} key={section.id} aria-labelledby={`heading-${section.id}`}>
                 <div className="history-biography__heading">
@@ -252,7 +581,7 @@ export default function History() {
             ))}
             <section className="history-biography__section history-biography__section--related" id="related" aria-labelledby="history-related-heading">
               <div className="history-biography__heading">
-                <span aria-hidden="true">05</span>
+                <span aria-hidden="true">{String(copy.sections.length + 1).padStart(2, "0")}</span>
                 <h2 id="history-related-heading">{copy.linksHeading}</h2>
               </div>
               <div className="history-related">
@@ -266,6 +595,16 @@ export default function History() {
               <div className="history-biography__source">
                 <strong>{copy.sourceTitle}</strong>
                 <p>{copy.sourceText}</p>
+                <h3>{copy.sourcesHeading}</h3>
+                <ul className="history-biography__references">
+                  {copy.sources.map((source) => (
+                    <li key={source.url}>
+                      <a href={source.url} target="_blank" rel="noopener noreferrer">
+                        {source.label}<span aria-hidden="true">↗</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </section>
           </article>
