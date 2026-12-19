@@ -66,7 +66,7 @@ function buildDraft(group, key) {
   const mapWins = matches.filter(match => match.result === "win").length;
   const mapLosses = matches.length - mapWins;
   const result = mapWins > mapLosses ? "перемогла" : mapWins < mapLosses ? "поступилася" : "зіграла";
-  const date = new Date(first.finishedAt).toLocaleDateString("uk-UA", { timeZone: "UTC", day: "numeric", month: "long", year: "numeric" });
+  const date = new Date(first.finishedAt).toLocaleDateString("uk-UA", { timeZone: "UTC", day: "numeric", month: "long", year: "numeric" }).replace(/\s*р\.$/, " року");
   const mapScore = matches.length > 1 ? String(mapWins) + ":" + String(mapLosses) + " за картами" : String(first.ownTeam.score) + ":" + String(first.opponent.score) + " на карті";
   const headline = result === "зіграла"
     ? "ISTe провела матчі проти " + opponent + " у " + competition
