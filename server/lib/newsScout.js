@@ -96,7 +96,7 @@ function buildDraft(group, key) {
   ].join("\n");
   const suffix = createHash("sha256").update(key).digest("hex").slice(0, 14);
   const slug = "iste-faceit-" + new Date(first.finishedAt).toISOString().slice(0, 10) + "-" + suffix;
-  return { title, slug, excerpt, content, category: "Матчі", status: "draft", is_featured: false, cover_url: null, matchIds: matches.map(match => String(match.matchId)) };
+  return { title, slug, excerpt, content, category: "Матчі", status: "draft", is_featured: false, cover_url: null, eventDay: new Date(first.finishedAt).toISOString().slice(0, 10), opponent, competition, matchIds: matches.map(match => String(match.matchId)) };
 }
 
 export function createIsteNewsDrafts(payload, options = {}) {
