@@ -283,6 +283,7 @@ export default function AdminNews() {
 
   const [saving, setSaving] =
     useState(false);
+  const [scouting, setScouting] = useState(false);
 
   const [
     deletingId,
@@ -592,6 +593,37 @@ export default function AdminNews() {
       });
     } catch {
       // Сервер запишет ошибку в журнал.
+    }
+  }
+
+  async function runNewsScout() {
+    if (scouting || loading) return;
+    setScouting(true);
+    setErrorMessage("");
+    setSuccessMessage("");
+    try {
+      const response = await fetch("/api/news-scout", {
+        method: "POST",
+        credentials: "include",
+        cache: "no-store",
+        headers: { Accept: "application/json", "Content-Type": "application/json" },
+        body: "{}",
+      });
+      const result = await response.json();
+      if (!response.ok || result?.ok !== true) {
+        throw new Error(result?.error || "Не удалось проверить результаты FACEIT.");
+      }
+      setStatusFilter("draft");
+      await loadPosts();
+      setSuccessMessage(
+        result.createdDrafts > 0
+          ? "Автопоиск: создано черновиков — " + result.createdDrafts + ". Проверьте результаты перед публикацией."
+          : "Автопоиск завершён: новых подтверждённых событий нет. Уже обработано: " + result.existingSkipped + ".",
+      );
+    } catch (error) {
+      setErrorMessage("Не удалось выполнить автопоиск: " + (error?.message || "повторите позже"));
+    } finally {
+      setScouting(false);
     }
   }
 
@@ -1361,6 +1393,17 @@ export default function AdminNews() {
         ) : null}
 
         <div className="admin-news-toolbar">
+          {canManageAll ? (
+            <button
+              className="admin-news-secondary"
+              type="button"
+              onClick={() => void runNewsScout()}
+              disabled={scouting || loading}
+              title="Поиск подтверждённых матчей FACEIT. Новые материалы сохраняются как черновики."
+            >
+              {scouting ? "Проверяем FACEIT..." : "Найти новости ISTe"}
+            </button>
+          ) : null}
           <label>
             <span className="sr-only">
               Поиск по новостям
