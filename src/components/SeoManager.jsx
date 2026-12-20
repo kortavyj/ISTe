@@ -334,6 +334,7 @@ function getCoFounderPashaSchema(language) {
       name,
       url,
       jobTitle: "Co-founder and Competitive Division Lead of ISTe",
+      image: SITE_URL + "/images/pasha-bas.webp",
       description: pages.pages["/history/pasha-bas"].description,
       worksFor: { "@id": SITE_URL + "/#organization" },
       mainEntityOfPage: { "@id": url + "#profilepage" }
@@ -558,7 +559,7 @@ export default function SeoManager() {
       'meta[property="og:image"]',
       {
         property: "og:image",
-        content: path === "/history" ? new URL(founderPhoto, SITE_URL).href : DEFAULT_IMAGE,
+        content: path === "/history" ? new URL(founderPhoto, SITE_URL).href : path === "/history/pasha-bas" ? SITE_URL + "/images/pasha-bas.webp" : DEFAULT_IMAGE,
       },
     );
 
@@ -593,7 +594,7 @@ export default function SeoManager() {
       'meta[name="twitter:image"]',
       {
         name: "twitter:image",
-        content: DEFAULT_IMAGE,
+        content: path === "/history/pasha-bas" ? SITE_URL + "/images/pasha-bas.webp" : DEFAULT_IMAGE,
       },
     );
 
