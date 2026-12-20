@@ -30,7 +30,7 @@ const COPY = {
     "contents": "Зміст",
     "infobox": "Коротко про співзасновника",
     "infoboxName": "Бас Паша",
-    "noPhoto": "Ілюстративна монограма · фотографія не надана",
+    "noPhoto": "Портрет Паші Баса",
     "details": [
       [
         "Ім’я",
@@ -158,7 +158,7 @@ const COPY = {
     "contents": "Содержание",
     "infobox": "Краткие сведения",
     "infoboxName": "Бас Паша",
-    "noPhoto": "Символическая монограмма · фотография не предоставлена",
+    "noPhoto": "Портрет Паши Баса",
     "details": [
       [
         "Имя",
@@ -286,7 +286,7 @@ const COPY = {
     "contents": "Contents",
     "infobox": "Profile at a glance",
     "infoboxName": "Pasha Bas",
-    "noPhoto": "Illustrative monogram · no photograph provided",
+    "noPhoto": "Portrait of Pasha Bas",
     "details": [
       [
         "Name",
@@ -499,11 +499,18 @@ export default function CoFounderPasha() {
               <span className="history-infobox__tag">{copy.infobox}</span>
               <span className="history-infobox__verified">ISTe</span>
             </div>
-            <div className="pasha-profile__portrait" role="img" aria-label={copy.noPhoto}>
-              <span className="pasha-profile__portrait-grid" aria-hidden="true" />
-              <span className="pasha-profile__portrait-text" aria-hidden="true">PB<span>.</span></span>
-              <span className="pasha-profile__portrait-caption" aria-hidden="true">ISTe / CO-FOUNDER</span>
-            </div>
+            <figure className="pasha-profile__portrait">
+              <img
+                className="pasha-profile__portrait-photo"
+                src="/images/pasha-bas.webp"
+                alt={copy.noPhoto}
+                width="320"
+                height="480"
+                loading="eager"
+                decoding="async"
+              />
+              <figcaption className="pasha-profile__portrait-caption">ISTe / CO-FOUNDER</figcaption>
+            </figure>
             <div className="pasha-profile__infobox-name">{copy.infoboxName}</div>
             <div className="history-infobox__role">{copy.role}</div>
             <dl className="history-infobox__facts">
