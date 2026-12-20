@@ -30,8 +30,13 @@ const destinations = [
   },
   {
     path: "/history",
-    title: "Історія ISTe | Засновник Євген Kortavyj",
-    description: "Історія створення ISTe та шлях засновника Євгена Kortavyj у кіберспорті та спільноті Counter-Strike 2.",
+    title: "Лапін Євгеній Олександрович (Kortavyj) | Засновник ISTe",
+    description: "Офіційна біографія Євгенія Лапіна (Kortavyj), засновника ISTe. Шлях від Counter-Strike до розвитку кіберспортивної організації.",
+  },
+  {
+    path: "/history/pasha-bas",
+    title: "Бас Паша | Співзасновник ISTe та куратор ігрового напряму",
+    description: "Біографія Паші Баса: Counter-Strike з 2014 року, відродження ISTe у 2026 році, розвиток команди та мета виступити на Major.",
   },
   {
     path: "/partners",
