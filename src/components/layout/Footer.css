@@ -305,55 +305,66 @@
 .footer-group{border-left-color:#422027}
 
 
-/* Compact editorial founder identity in the club footer. */
+/* Leadership directory inside the footer, with two clearly distinct biographies. */
+.footer-founders {
+  display: grid;
+  min-width: 0;
+  width: 100%;
+  gap: 9px;
+  margin-bottom: 4px;
+}
+.footer-founders__title {
+  display: block;
+  margin-bottom: 2px;
+  color: #f2e9ed;
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 800;
+  letter-spacing: -.015em;
+}
 .footer-founder {
-  display: inline-flex;
+  display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 3px;
+  gap: 2px;
+  min-width: 0;
   width: fit-content;
   max-width: 100%;
-  padding: 2px 0 3px 12px;
-  border-left: 2px solid #ed3445;
-  color: inherit;
+  padding: 3px 0 3px 10px;
+  border-left: 2px solid #af394b;
   text-decoration: none;
-  transition: border-color 180ms ease, transform 180ms ease;
+  transition: border-color .18s ease, transform .18s ease;
 }
 .footer-founder__name {
-  color: #f5f2f4;
-  font-size: 14px;
-  font-weight: 800;
-  line-height: 1.35;
-  letter-spacing: -.012em;
+  color: #f1edf0;
+  font-size: 12px;
+  line-height: 1.42;
+  font-weight: 740;
+  overflow-wrap: anywhere;
 }
 .footer-founder__role {
-  color: #d4cbd0;
-  font-size: 12px;
-  font-weight: 670;
-  line-height: 1.4;
-}
-.footer-founder__direction {
-  color: #98929c;
-  font-size: 11px;
-  font-weight: 500;
-  line-height: 1.45;
+  color: #a7a2ac;
+  font-size: 10.5px;
+  font-weight: 520;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 .footer-founder:hover,
 .footer-founder:focus-visible {
-  border-left-color: #ff6471;
-  transform: translateX(3px);
+  border-left-color: #f34a60;
+  transform: translateX(2px);
 }
 .footer-founder:hover .footer-founder__name,
-.footer-founder:focus-visible .footer-founder__name { color: #fff; }
+.footer-founder:focus-visible .footer-founder__name { color: white; }
 .footer-founder:focus-visible {
   outline: 2px solid #ff4c53;
   outline-offset: 4px;
 }
 @media (max-width: 420px) {
-  .footer-founder { gap: 2px; padding-left: 10px; }
-  .footer-founder__name { font-size: 13px; }
-  .footer-founder__role { font-size: 11.5px; }
-  .footer-founder__direction { font-size: 10.5px; }
+  .footer-founders { gap: 8px; }
+  .footer-founders__title { font-size: 12px; }
+  .footer-founder__name { font-size: 11.5px; }
+  .footer-founder__role { font-size: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .footer-founder { transition: none; }
