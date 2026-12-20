@@ -34,7 +34,7 @@ const TEXT = {
 
 const PROFILES = [
   { slug: "kortavyj", path: "/history", name: "Лапін Євгеній Олександрович", nickname: "KORTAVYJ", image: founderPhoto },
-  { slug: "pasha", path: "/history/pasha-bas", name: "Бас Паша", nickname: "PASHA BAS" },
+  { slug: "pasha", path: "/history/pasha-bas", name: "Бас Паша", nickname: "PASHA BAS", image: "/images/pasha-bas.webp" },
 ];
 
 export default function LeadershipDirectory({ language = "uk", current }) {
