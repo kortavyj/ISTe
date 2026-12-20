@@ -61,10 +61,12 @@ const SEO = {
           "Офіційні партнери ISTesport та інформація для брендів, організаторів турнірів і медіапроєктів.",
       },
       "/history": {
-        title:
-          "Євген Kortavyj | Засновник ISTe, стример і музикант",
-        description:
-          "Євген, відомий як Kortavyj, — засновник і власник ISTesport, стример і музикант. Історія створення ISTe та розвитку проєкту.",
+        title: "Лапін Євгеній Олександрович (Kortavyj) | Засновник ISTe",
+        description: "Офіційна біографія Євгенія Лапіна: створення ISTe у 2022 році, повернення у 2026-му, технології, медіа та кіберспорт.",
+      },
+      "/history/pasha-bas": {
+        title: "Бас Паша | Співзасновник ISTe та куратор ігрового напряму",
+        description: "Паша Бас: Counter-Strike з 2014 року, робота зі складом ISTe, відродження команди у 2026 році та амбіції Major.",
       },
       "/collaborate": { title: "Співпраця та партнерство з ISTe | Для брендів і клубів", description: "Партнерство з ISTe: кіберспортивні турніри, інтеграції брендів, розробка цифрових рішень та форма звернення." },
       "/discord": { title: "Discord бот ISTe | Інструменти для спільнот", description: "Discord бот ISTe для ігрових серверів: можливості, інструменти та інформація про проєкт." },
@@ -79,11 +81,11 @@ const SEO = {
     },
     founder: {
       pageName:
-        "Євген Kortavyj — засновник ISTe",
+        "Лапін Євгеній Олександрович (Kortavyj) — засновник ISTe",
       pageDescription:
-        "Офіційна сторінка Євгена, відомого під ніком Kortavyj, засновника і власника ISTesport, стримера та музиканта.",
+        "Офіційна біографія Євгенія Лапіна (Kortavyj), засновника та співкерівника ISTe.",
       personDescription:
-        "Засновник і власник ISTesport, стример та музикант.",
+        "Засновник ISTe, відповідає за технології та маркетинг.",
     },
   },
 
@@ -133,10 +135,12 @@ const SEO = {
           "Официальные партнёры ISTesport и информация для брендов, организаторов турниров и медиапроектов.",
       },
       "/history": {
-        title:
-          "Евгений Kortavyj | Основатель ISTe, стример и музыкант",
-        description:
-          "Евгений, известный как Kortavyj, — основатель и владелец ISTesport, стример и музыкант. История создания ISTe и развития проекта.",
+        title: "Лапин Евгений Александрович (Kortavyj) | Основатель ISTe",
+        description: "Биография Евгения Лапина: создание ISTe в 2022 году, возрождение в 2026-м, технологии и маркетинг.",
+      },
+      "/history/pasha-bas": {
+        title: "Бас Паша | Сооснователь ISTe и куратор игрового направления",
+        description: "Биография Паши Баса: Counter-Strike с 2014 года, работа с составом ISTe, достижения и планы.",
       },
       "/collaborate": { title: "Сотрудничество с ISTe | Партнёрам и брендам", description: "Предложения ISTe для брендов: киберспортивные турниры, рекламные интеграции, цифровые решения и форма заявки." },
       "/discord": { title: "Discord бот ISTe | Инструменты для сообществ", description: "Discord бот ISTe для игровых серверов, функции и информация о сервисе." },
@@ -205,10 +209,12 @@ const SEO = {
           "Official ISTesport partners and information for brands, tournament organizers and media projects.",
       },
       "/history": {
-        title:
-          "Evgeniy Kortavyj | ISTe Founder, Streamer and Musician",
-        description:
-          "Evgeniy, known online as Kortavyj, is the founder and owner of ISTesport, a streamer and musician. The story of ISTe and its development.",
+        title: "Yevhenii Oleksandrovych Lapin (Kortavyj) | ISTe Founder",
+        description: "Founder Yevhenii Lapin's story: creating ISTe in 2022, its revival in 2026, technology and marketing.",
+      },
+      "/history/pasha-bas": {
+        title: "Pasha Bas | ISTe Co-founder and Competitive Team Lead",
+        description: "Pasha Bas on his Counter-Strike journey since 2014, reviving ISTe, team leadership and future ambitions.",
       },
       "/collaborate": { title: "ISTe Partnerships | Brands and Esports Clubs", description: "Partner with ISTe for esports tournaments, brand activations and digital solutions. Send a collaboration request." },
       "/discord": { title: "ISTe Discord Bot | Community Tools", description: "Explore ISTe Discord bot tools and features for gaming communities." },
@@ -223,11 +229,11 @@ const SEO = {
     },
     founder: {
       pageName:
-        "Evgeniy Kortavyj — Founder of ISTe",
+        "Yevhenii Oleksandrovych Lapin (Kortavyj) — Founder of ISTe",
       pageDescription:
-        "Official profile of Evgeniy, known online as Kortavyj, founder and owner of ISTesport, streamer and musician.",
+        "Official profile of Yevhenii Oleksandrovych Lapin, ISTe founder and technology and marketing lead.",
       personDescription:
-        "Founder and owner of ISTesport, streamer and musician.",
+        "ISTe founder overseeing technology and marketing.",
     },
   },
 };
@@ -278,10 +284,10 @@ function getFounderProfileSchema(language) {
         "https://www.istesport.com/history#person",
       name:
         language === "uk"
-          ? "Євген"
+          ? "Лапін Євгеній Олександрович"
           : language === "en"
-            ? "Evgeniy"
-            : "Евгений",
+            ? "Yevhenii Oleksandrovych Lapin"
+            : "Лапин Евгений Александрович",
       alternateName: "Kortavyj",
       url: "https://www.istesport.com/history",
       jobTitle: "Founder & Owner of ISTe",
@@ -304,6 +310,33 @@ function getFounderProfileSchema(language) {
         "@id":
           "https://www.istesport.com/history#profilepage",
       },
+    },
+  };
+}
+
+function getCoFounderPashaSchema(language) {
+  const pages = SEO[language] ?? SEO.uk;
+  const url = SITE_URL + "/history/pasha-bas";
+  const name = language === "en" ? "Pasha Bas" : "Бас Паша";
+  return {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": url + "#profilepage",
+    url,
+    name: pages.pages["/history/pasha-bas"].title,
+    description: pages.pages["/history/pasha-bas"].description,
+    inLanguage: language,
+    isPartOf: { "@id": SITE_URL + "/#website" },
+    publisher: { "@id": SITE_URL + "/#organization" },
+    mainEntity: {
+      "@type": "Person",
+      "@id": url + "#person",
+      name,
+      url,
+      jobTitle: "Co-founder and Competitive Division Lead of ISTe",
+      description: pages.pages["/history/pasha-bas"].description,
+      worksFor: { "@id": SITE_URL + "/#organization" },
+      mainEntityOfPage: { "@id": url + "#profilepage" }
     },
   };
 }
@@ -400,7 +433,7 @@ function syncProfileJsonLd(path, language) {
       PROFILE_JSON_LD_ID,
     );
 
-  if (path !== "/history") {
+  if (path !== "/history" && path !== "/history/pasha-bas") {
     existing?.remove();
     return;
   }
@@ -412,7 +445,7 @@ function syncProfileJsonLd(path, language) {
   script.id = PROFILE_JSON_LD_ID;
   script.type = "application/ld+json";
   script.textContent = JSON.stringify(
-    getFounderProfileSchema(language),
+    path === "/history" ? getFounderProfileSchema(language) : getCoFounderPashaSchema(language),
   );
 
   if (!existing) {
@@ -534,7 +567,7 @@ export default function SeoManager() {
       {
         property: "og:type",
         content:
-          path === "/history"
+          path === "/history" || path === "/history/pasha-bas"
             ? "profile"
             : "website",
       },
