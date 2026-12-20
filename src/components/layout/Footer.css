@@ -316,14 +316,14 @@
   line-height: 1.55;
   text-wrap: pretty;
 }
-@media (min-width: 901px) {
+@media (min-width: 1121px) {
   .footer-navigation {
     grid-template-columns: minmax(95px, .72fr) minmax(350px, 1.7fr) minmax(145px, .87fr);
     gap: clamp(16px, 2vw, 30px);
   }
   .footer-link--leadership { white-space: nowrap; }
 }
-@media (max-width: 900px) {
+@media (max-width: 1120px) {
   .footer-navigation {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
