@@ -142,6 +142,10 @@
       "destination": "/_seo/history.html"
     },
     {
+      "source": "/history/pasha-bas",
+      "destination": "/_seo/history__pasha-bas.html"
+    },
+    {
       "source": "/partners",
       "destination": "/_seo/partners.html"
     },
