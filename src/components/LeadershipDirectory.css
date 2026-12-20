@@ -1,0 +1,154 @@
+
+.leadership-directory {
+  width: 100%;
+  margin-top: clamp(64px, 8vw, 120px);
+  padding-top: clamp(36px, 4vw, 55px);
+  border-top: 1px solid #313039;
+}
+.leadership-directory__intro { max-width: 780px; margin-bottom: 27px; }
+.leadership-directory__eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: #e36174;
+  font-size: .72rem;
+  letter-spacing: .17em;
+  font-weight: 810;
+}
+.leadership-directory__intro h2 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.75rem, 3vw, 2.65rem);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -.047em;
+}
+.leadership-directory__intro p {
+  margin: 12px 0 0;
+  max-width: 560px;
+  color: #a2a3ae;
+  font-size: .92rem;
+  line-height: 1.7;
+}
+.leadership-directory__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.leadership-person {
+  display: grid;
+  grid-template-columns: minmax(125px, .7fr) minmax(0, 1.3fr);
+  min-height: 215px;
+  border: 1px solid #34333d;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #141419;
+  text-decoration: none;
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+.leadership-person:hover,
+.leadership-person:focus-visible {
+  border-color: #965165;
+  background: #1c181f;
+  transform: translateY(-2px);
+}
+.leadership-person--current { border-color: #593743; }
+.leadership-person__art {
+  position: relative;
+  overflow: hidden;
+  min-height: 215px;
+  background: #1b1b22;
+}
+.leadership-person__art::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(4,4,7,0) 52%, rgba(4,4,7,.57));
+}
+.leadership-person__art img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 28%;
+  filter: saturate(.76);
+}
+.leadership-person__art--monogram {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 80% 18%, rgba(193,35,65,.22), transparent 65%),
+    repeating-linear-gradient(130deg, transparent 0, transparent 31px, rgba(255,255,255,.018) 32px),
+    #20191f;
+}
+.leadership-person__art--monogram > span {
+  color: #e5dce2;
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 850;
+  letter-spacing: -.1em;
+}
+.leadership-person__art-mark { color: #d94159; }
+.leadership-person__index {
+  position: absolute;
+  left: 14px;
+  bottom: 13px;
+  z-index: 1;
+  font-size: .74rem;
+  font-weight: 800;
+  color: #e2dde1;
+}
+.leadership-person__content {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  padding: 21px clamp(14px, 2.2vw, 28px);
+}
+.leadership-person__nickname {
+  color: #d65c70;
+  font-size: .69rem;
+  font-weight: 850;
+  letter-spacing: .14em;
+}
+.leadership-person__content > strong {
+  color: #f8f7f9;
+  font-size: clamp(1.08rem, 1.65vw, 1.55rem);
+  font-weight: 790;
+  line-height: 1.35;
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+}
+.leadership-person__role {
+  color: #a6a5af;
+  font-size: .8rem;
+  line-height: 1.5;
+}
+.leadership-person__read {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 13px;
+  color: #e9adba;
+  font-size: .78rem;
+  font-weight: 750;
+}
+.leadership-person__read span { color: #d85872; }
+@media (max-width: 760px) {
+  .leadership-directory__grid { grid-template-columns: 1fr; }
+  .leadership-person { min-height: 175px; }
+  .leadership-person__art { min-height: 175px; }
+}
+@media (max-width: 440px) {
+  .leadership-person { grid-template-columns: minmax(104px, .8fr) minmax(0, 1.5fr); }
+  .leadership-person__content { padding: 14px; gap: 6px; }
+  .leadership-person__content > strong { font-size: 1.09rem; }
+  .leadership-person__role { font-size: .73rem; }
+  .leadership-person__read { margin-top: 8px; }
+  .leadership-person__art--monogram > span { font-size: 3.1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .leadership-person { transition: none; }
+  .leadership-person:hover { transform: none; }
+}
