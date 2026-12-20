@@ -27,6 +27,7 @@ import DiscordBot from "./pages/DiscordBot.jsx";
 import ForgotPassword from "./pages/ForgotPassword.jsx";
 import FounderDashboard from "./pages/FounderDashboard.jsx";
 import History from "./pages/History.jsx";
+import CoFounderPasha from "./pages/CoFounderPasha.jsx";
 import Highlights from "./pages/Highlights.jsx";
 import Home from "./pages/Home.jsx";
 import { Privacy, Terms } from "./pages/Legal.jsx";
@@ -155,6 +156,7 @@ export default function App() {
           <Route path="/collaborate" element={<Collaborate />} />
           <Route path="/discord" element={<DiscordBot />} />
           <Route path="/history" element={<History />} />
+          <Route path="/history/pasha-bas" element={<CoFounderPasha />} />
           <Route path="/highlights" element={<Highlights />} />
           <Route path="/contacts" element={<Contacts />} />
           <Route path="/shop" element={<Shop />} />
