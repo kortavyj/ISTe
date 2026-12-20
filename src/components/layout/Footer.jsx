@@ -21,13 +21,24 @@ const footerGroups = [
     titleKey: "footer.club",
     links: [
       {
-        customLabel: {
-          uk: "Бас Паша · Співзасновник ISTe · Керівник ігрового напряму",
-          ru: "Бас Паша · Сооснователь ISTe · Руководитель игрового направления",
-          en: "Pasha Bas · ISTe Co-founder · Competitive Division Lead",
+        leadership: {
+          uk: {
+            name: "Бас Паша",
+            role: "Співзасновник ISTe",
+            direction: "Керівник ігрового напряму",
+          },
+          ru: {
+            name: "Бас Паша",
+            role: "Сооснователь ISTe",
+            direction: "Руководитель игрового направления",
+          },
+          en: {
+            name: "Pasha Bas",
+            role: "ISTe Co-founder",
+            direction: "Competitive Division Lead",
+          },
         },
         to: "/history/pasha-bas",
-        className: "footer-link--leadership",
       },
       { labelKey: "footer.shop", to: "/shop" },
       { labelKey: "footer.contacts", to: "/contacts" },
@@ -56,10 +67,21 @@ const footerGroups = [
   },
 ];
 
-function FooterLink({ item, label }) {
+function FooterLink({ item, label, language }) {
+  if (item.leadership) {
+    const person = item.leadership[language] || item.leadership.uk;
+    return (
+      <Link className="footer-founder" to={item.to}>
+        <span className="footer-founder__name">{person.name}</span>
+        <span className="footer-founder__role">{person.role}</span>
+        <span className="footer-founder__direction">{person.direction}</span>
+      </Link>
+    );
+  }
+
   if (item.to) {
     return (
-      <Link className={item.className ? `footer-link ${item.className}` : "footer-link"} to={item.to}>
+      <Link className="footer-link" to={item.to}>
         {label}
       </Link>
     );
@@ -121,7 +143,9 @@ export default function Footer() {
                     {group.links.map((item) => {
                       const label = item.customLabel
                         ? item.customLabel[language] || item.customLabel.uk
-                        : t(item.labelKey);
+                        : item.leadership
+                          ? null
+                          : t(item.labelKey);
 
                       const key =
                         item.labelKey ||
@@ -132,6 +156,7 @@ export default function Footer() {
                         <FooterLink
                           item={item}
                           label={label}
+                          language={language}
                           key={key}
                         />
                       );
