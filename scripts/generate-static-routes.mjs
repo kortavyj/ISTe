@@ -11,6 +11,7 @@ const routes = [
   "news",
   "partners",
   "history",
+  "history/pasha-bas",
   "contacts",
   "shop",
   "privacy",
