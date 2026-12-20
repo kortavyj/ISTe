@@ -20,7 +20,8 @@ const footerGroups = [
   {
     titleKey: "footer.club",
     links: [
-      { customLabel: { uk: "Засновник ISTe", ru: "Основатель ISTe", en: "Founder of ISTe" }, to: "/history" },
+      { customLabel: { uk: "Засновники ISTe", ru: "Основатели ISTe", en: "ISTe founders" }, to: "/history" },
+      { customLabel: { uk: "Бас Паша · Ігровий напрям", ru: "Бас Паша · Игровой отдел", en: "Pasha Bas · Team leadership" }, to: "/history/pasha-bas" },
       { labelKey: "footer.shop", to: "/shop" },
       { labelKey: "footer.contacts", to: "/contacts" },
       { customLabel: { uk: "Співпраця та партнерство", ru: "Сотрудничество и партнёрство", en: "Business & Partnerships" }, to: "/collaborate" },
