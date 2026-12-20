@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 import founderPhoto from "../assets/history/evgeniy_kortavyj.webp";
+import LeadershipDirectory from "../components/LeadershipDirectory.jsx";
 
 import "./History.css";
 
@@ -146,6 +147,11 @@ const COPY = {
     ],
     "linksHeading": "Пов’язані матеріали",
     "related": [
+      {
+        "label": "Бас Паша",
+        "to": "/history/pasha-bas",
+        "detail": "Співзасновник ISTe · Куратор ігрового напряму"
+      },
       {
         "label": "Склад ISTe",
         "to": "/team",
@@ -326,6 +332,11 @@ const COPY = {
     "linksHeading": "Связанные материалы",
     "related": [
       {
+        "label": "Бас Паша",
+        "to": "/history/pasha-bas",
+        "detail": "Сооснователь ISTe · Куратор игрового направления"
+      },
+      {
         "label": "Состав ISTe",
         "to": "/team",
         "detail": "Основная команда и академия"
@@ -505,6 +516,11 @@ const COPY = {
     "linksHeading": "Related pages",
     "related": [
       {
+        "label": "Pasha Bas",
+        "to": "/history/pasha-bas",
+        "detail": "ISTe co-founder · Competitive division lead"
+      },
+      {
         "label": "ISTe roster",
         "to": "/team",
         "detail": "Main team and academy"
@@ -651,6 +667,7 @@ export default function History() {
             <Link to="/contacts" className="history-infobox__contact">{copy.contact}<span aria-hidden="true">↗</span></Link>
           </aside>
         </div>
+        <LeadershipDirectory language={language} current="kortavyj" />
       </div>
     </main>
   );
