@@ -23,22 +23,27 @@ const footerGroups = [
       {
         leadership: {
           uk: {
-            name: "Бас Паша",
-            role: "Співзасновник ISTe",
-            direction: "Керівник ігрового напряму",
+            heading: "Засновники ISTe",
+            people: [
+              { name: "Лапін Євгеній", role: "Засновник · Технології та маркетинг", to: "/history" },
+              { name: "Бас Паша", role: "Співзасновник · Ігровий напрям", to: "/history/pasha-bas" },
+            ],
           },
           ru: {
-            name: "Бас Паша",
-            role: "Сооснователь ISTe",
-            direction: "Руководитель игрового направления",
+            heading: "Основатели ISTe",
+            people: [
+              { name: "Лапин Евгений", role: "Основатель · Технологии и маркетинг", to: "/history" },
+              { name: "Бас Паша", role: "Сооснователь · Игровое направление", to: "/history/pasha-bas" },
+            ],
           },
           en: {
-            name: "Pasha Bas",
-            role: "ISTe Co-founder",
-            direction: "Competitive Division Lead",
+            heading: "ISTe founders",
+            people: [
+              { name: "Yevhenii Lapin", role: "Founder · Technology & marketing", to: "/history" },
+              { name: "Pasha Bas", role: "Co-founder · Competitive division", to: "/history/pasha-bas" },
+            ],
           },
         },
-        to: "/history/pasha-bas",
       },
       { labelKey: "footer.shop", to: "/shop" },
       { labelKey: "footer.contacts", to: "/contacts" },
@@ -69,13 +74,17 @@ const footerGroups = [
 
 function FooterLink({ item, label, language }) {
   if (item.leadership) {
-    const person = item.leadership[language] || item.leadership.uk;
+    const group = item.leadership[language] || item.leadership.uk;
     return (
-      <Link className="footer-founder" to={item.to}>
-        <span className="footer-founder__name">{person.name}</span>
-        <span className="footer-founder__role">{person.role}</span>
-        <span className="footer-founder__direction">{person.direction}</span>
-      </Link>
+      <div className="footer-founders" role="group" aria-label={group.heading}>
+        <span className="footer-founders__title">{group.heading}</span>
+        {group.people.map((person) => (
+          <Link className="footer-founder" to={person.to} key={person.to}>
+            <span className="footer-founder__name">{person.name}</span>
+            <span className="footer-founder__role">{person.role}</span>
+          </Link>
+        ))}
+      </div>
     );
   }
 
