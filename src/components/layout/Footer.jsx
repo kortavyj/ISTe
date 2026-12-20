@@ -20,8 +20,15 @@ const footerGroups = [
   {
     titleKey: "footer.club",
     links: [
-      { customLabel: { uk: "Засновники ISTe", ru: "Основатели ISTe", en: "ISTe founders" }, to: "/history" },
-      { customLabel: { uk: "Бас Паша · Ігровий напрям", ru: "Бас Паша · Игровой отдел", en: "Pasha Bas · Team leadership" }, to: "/history/pasha-bas" },
+      {
+        customLabel: {
+          uk: "Бас Паша · Співзасновник ISTe · Керівник ігрового напряму",
+          ru: "Бас Паша · Сооснователь ISTe · Руководитель игрового направления",
+          en: "Pasha Bas · ISTe Co-founder · Competitive Division Lead",
+        },
+        to: "/history/pasha-bas",
+        className: "footer-link--leadership",
+      },
       { labelKey: "footer.shop", to: "/shop" },
       { labelKey: "footer.contacts", to: "/contacts" },
       { customLabel: { uk: "Співпраця та партнерство", ru: "Сотрудничество и партнёрство", en: "Business & Partnerships" }, to: "/collaborate" },
@@ -52,7 +59,7 @@ const footerGroups = [
 function FooterLink({ item, label }) {
   if (item.to) {
     return (
-      <Link className="footer-link" to={item.to}>
+      <Link className={item.className ? `footer-link ${item.className}` : "footer-link"} to={item.to}>
         {label}
       </Link>
     );
