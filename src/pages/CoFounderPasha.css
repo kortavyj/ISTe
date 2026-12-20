@@ -1,0 +1,164 @@
+
+.pasha-profile {
+  background:
+    radial-gradient(ellipse 41% 20% at 92% 8%, rgba(143, 27, 54, .15), transparent 80%),
+    radial-gradient(ellipse 35% 25% at 12% 82%, rgba(130, 16, 39, .055), transparent 85%),
+    #09090c;
+}
+.pasha-profile__hero {
+  position: relative;
+  overflow: hidden;
+}
+.pasha-profile__hero-content {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+.pasha-profile__hero-content h1 { position: relative; z-index: 1; }
+.pasha-profile__hero-mark {
+  align-self: end;
+  color: #262028;
+  font-size: clamp(3rem, 8.5vw, 8.5rem);
+  line-height: .95;
+  font-weight: 920;
+  letter-spacing: -.10em;
+  white-space: nowrap;
+  user-select: none;
+  pointer-events: none;
+}
+.pasha-profile__hero-mark span { color: #71303f; }
+.pasha-profile__infobox { border-color: #45333d; }
+.pasha-profile__portrait {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  margin: 13px 13px 0;
+  min-height: 310px;
+  aspect-ratio: 1 / 1.05;
+  border-radius: 7px;
+  border: 1px solid #503e48;
+  background:
+    radial-gradient(circle at 78% 20%, rgba(218, 52, 78, .26), transparent 43%),
+    radial-gradient(circle at 12% 83%, rgba(136, 43, 67, .15), transparent 55%),
+    #221a22;
+}
+.pasha-profile__portrait-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, transparent 49.8%, rgba(255,255,255,.045) 50%, transparent 50.2%),
+    linear-gradient(0deg, transparent 49.8%, rgba(255,255,255,.045) 50%, transparent 50.2%),
+    repeating-linear-gradient(145deg, transparent, transparent 32px, rgba(255,255,255,.016) 33px);
+}
+.pasha-profile__portrait::before {
+  position: absolute;
+  inset: 22px;
+  content: "";
+  border: 1px solid rgba(238, 169, 186, .10);
+  border-radius: 2px;
+}
+.pasha-profile__portrait::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 70%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  content: "";
+  background: rgba(205, 55, 81, .08);
+  filter: blur(27px);
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+.pasha-profile__portrait-text {
+  margin: -10px 0 0;
+  color: #f7eef1;
+  font-size: clamp(5rem, 9vw, 8.5rem);
+  font-weight: 900;
+  letter-spacing: -.12em;
+  line-height: 1;
+  text-shadow: 0 8px 42px rgba(0,0,0,.3);
+}
+.pasha-profile__portrait-text span { color: #ed5a73; }
+.pasha-profile__portrait-caption {
+  position: absolute;
+  left: 21px;
+  right: 21px;
+  bottom: 19px;
+  color: #c1a0ad;
+  font-size: .65rem;
+  font-weight: 790;
+  letter-spacing: .2em;
+}
+.pasha-profile__infobox-name {
+  padding: 15px 13px 4px;
+  color: #fff;
+  font-size: 1.23rem;
+  font-weight: 820;
+  letter-spacing: -.04em;
+}
+.pasha-profile__quote {
+  position: relative;
+  margin: 45px 0 34px;
+  overflow: hidden;
+  padding: clamp(30px, 4vw, 50px) clamp(24px, 4vw, 43px);
+  border: 1px solid #653747;
+  border-radius: 9px;
+  background:
+    radial-gradient(circle at 0 0, rgba(204,41,65,.12), transparent 52%),
+    #171117;
+}
+.pasha-profile__quote-sign {
+  position: absolute;
+  top: -23px;
+  left: 13px;
+  color: rgba(218, 57, 87, .21);
+  font-family: Georgia, serif;
+  font-size: 8rem;
+  line-height: 1;
+}
+.pasha-profile__quote p {
+  position: relative;
+  margin: 0;
+  color: #f6e9ed;
+  font-size: clamp(1.12rem, 1.8vw, 1.47rem);
+  font-weight: 610;
+  line-height: 1.65;
+  letter-spacing: -.015em;
+}
+.pasha-profile__quote footer {
+  position: relative;
+  margin-top: 22px;
+  color: #e78698;
+  font-size: .73rem;
+  font-weight: 790;
+  letter-spacing: .035em;
+}
+.pasha-profile__reference { margin-top: 12px; }
+@media (max-width: 1120px) {
+  .pasha-profile__portrait { min-height: 260px; }
+}
+@media (max-width: 740px) {
+  .pasha-profile__hero-mark { display: none; }
+  .pasha-profile__portrait {
+    min-height: 210px;
+    margin: 12px 0 8px 12px;
+    aspect-ratio: 4 / 5;
+  }
+  .pasha-profile__portrait-text { font-size: 5.3rem; }
+  .pasha-profile__infobox-name { padding-right: 12px; }
+}
+@media (max-width: 460px) {
+  .pasha-profile__portrait {
+    min-height: 235px;
+    margin: 12px 12px 0;
+    aspect-ratio: 4 / 2.9;
+  }
+  .pasha-profile__portrait-text { font-size: 5.4rem; }
+  .pasha-profile__infobox-name { padding: 12px 12px 4px; }
+  .pasha-profile__quote { margin-top: 36px; padding: 34px 20px; }
+}
