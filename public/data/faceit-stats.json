@@ -24,7 +24,7 @@
       "reason": "Капитан команды на FACEIT",
       "confidence": 95,
       "roleSource": "FACEIT statistical inference",
-      "winRate": null,
+      "winRate": 49,
       "kd": 1.15
     },
     {
@@ -4509,5 +4509,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-12-26T09:47:27.077Z"
+  "updatedAt": "2026-12-26T15:55:43.669Z"
 }
