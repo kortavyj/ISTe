@@ -99,13 +99,13 @@
       "captain": false,
       "faceitUrl": "https://www.faceit.com/ru/players/Droni452",
       "level": 10,
-      "elo": 2402,
+      "elo": 2399,
       "role": "SUPPORT",
       "reason": "Лучший вклад гранатами и ассистами",
       "confidence": 78,
       "roleSource": "FACEIT statistical inference",
       "winRate": 50,
-      "kd": 1.08
+      "kd": 1.1
     }
   ],
   "teamMatches": [
@@ -4493,5 +4493,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-12-30T17:25:57.046Z"
+  "updatedAt": "2026-12-30T22:51:19.939Z"
 }
