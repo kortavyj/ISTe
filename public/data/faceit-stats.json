@@ -89,7 +89,7 @@
       "confidence": 100,
       "roleSource": "ISTe manual roster override",
       "winRate": 51,
-      "kd": 1.04
+      "kd": 1.05
     },
     {
       "playerId": "4d0fc965-7c1e-4f7b-82c3-db5181680c61",
@@ -4493,5 +4493,5 @@
     "version": 1,
     "disclaimer": "Roles are estimates based on available FACEIT statistics and team captain status."
   },
-  "updatedAt": "2026-12-31T03:09:55.571Z"
+  "updatedAt": "2026-12-31T10:41:06.228Z"
 }
